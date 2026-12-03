@@ -1,0 +1,21 @@
+{
+  "outcome": "blocked",
+  "revision": "service-page-sha256:91dc5523eff793b5c2957fe7a46f83c256bdaa302862f12a79e3c4584e96d9e2",
+  "date": "2026-12-03",
+  "checks": [
+    {"check": "title-h1-canonical", "outcome": "pass", "evidence": "Browser: HTTP 200, one H1, canonical https://www.raidguild.org/services/ai-workflows at 390px and 1440px."},
+    {"check": "responsive", "outcome": "pass", "evidence": "No horizontal overflow at 390px and 1440px; not an October 23 visual-parity comparison."},
+    {"check": "faq-consistency", "outcome": "pass", "evidence": "faqNode reads the same forAudience(clientsFaq).items as the accordion; six focused SEO tests passed, including exact text and script escaping. Browser found FAQPage in homepage JSON-LD."},
+    {"check": "metadata", "outcome": "pass", "evidence": "Page exports title, description, canonical, OpenGraph/Twitter image and shared production-only ROBOTS gate. Image reused from existing homepage; no new imagery."},
+    {"check": "discovery", "outcome": "pass", "evidence": "Homepage link added; PUBLIC_ROUTES includes service route. Production sitemap output still requires post-merge verification; preview sitemap intentionally empty."},
+    {"check": "links", "outcome": "pass", "evidence": "Live Bootstrap offerings and homepage return 200. Existing inquiry anchor used; no real inquiry submitted."},
+    {"check": "http", "outcome": "pass", "evidence": "Live apex HTTP returns 308 Location https://raidguild.org/. No configuration change needed."},
+    {"check": "technical", "outcome": "pass", "evidence": "146 tests passed; explicit SEO suite 6/6 passed; TypeScript passed; lint 0 errors/1 existing warning; production build generated 19 pages."},
+    {"check": "author-and-dates", "outcome": "not_applicable", "evidence": "Institutional service page, not a dated article. Publisher is Organization; no invented author or modification date."}
+  ],
+  "blockers": [
+    {"severity": "high", "check": "human-review", "evidence": "Delivery-owner review of offer wording and rendered layout remains required; merged marketing copy was a proposal, not confirmation of all commitments."},
+    {"severity": "high", "check": "live-verification", "evidence": "No merge or deployment performed. New public URL, indexing, live JSON-LD and production sitemap must be verified after owner-approved release."}
+  ],
+  "warnings": ["No AI-answer scores, ranking gains, Lighthouse scores or certification claims.", "Chat remains noindex unchanged.", "Initial tests without Bun failed in editorial CLI subprocesses; rerun with Bun passed all 146."]
+}

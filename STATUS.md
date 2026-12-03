@@ -1,5 +1,9 @@
 # STATUS
 
+## Scoped AEO PR · 2026-12-03
+
+Isolated hosted checkout `/tmp/raid-aeo-site`, branch `radiant/ai-workflow-service`, based on upstream main `5509724`. Owner explicitly approved this baseline instead of October 23 and authorized the scoped implementation/PR. Clean checkout at start; personal worktrees untouched. Added service page, homepage discovery link, sitemap route and same-source FAQ schema; see root seo-aeo-audit.md/json and public-output-safety.json. Tests 146/146, explicit SEO tests 6/6, TypeScript and build passed; lint 0 errors/1 existing warning. Browser: service 200, correct H1/canonical, no overflow at 390/1440px; homepage FAQ schema present. No historic visual/editorial parity claim. No merge, deployment, DNS or chat changes. Next: owner copy/layout review, then release and live indexing checks. Outreach drafts remain unfinished.
+
 Current state verified on **2026-11-10 (-0300), evening (editorial cycle 02 close)** from the repository, the remotes, GitHub and the live hosts. Everything
 below "Session log" is history; the sections in this first part are the source of truth.
 

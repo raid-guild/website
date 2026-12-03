@@ -1420,3 +1420,7 @@ keeps the dark green. Audit: every link and button on `/` and `/community` in Ni
 tokens. This was the only green CTA; none remain. `tests/cta-contrast.test.mjs` pins it.
 Shipped as a separate hotfix (`fix/night-moloch-cta-navy` from `main` `8164bf6`): PR #111 was squash-merged and deployed
 before this commit reached it, so production kept the dark-green Night CTA.
+
+## 2026-12-03 · Scoped AEO implementation proposal
+
+Owner approved current upstream main as the baseline for this isolated hosted AEO PR, waiving the unavailable October 23 baseline for this scope only. Add a dedicated business-AI workflow service route, homepage discovery link, production sitemap entry and FAQ schema derived from current visible content. Reuse existing inquiry routing; no fabricated pricing or case outcomes. Keep chat noindex and DNS/hosting untouched. HTTP already returns 308 to HTTPS. Root audit artifacts capture checks and publication blockers. No merge/deploy authorized in this step.

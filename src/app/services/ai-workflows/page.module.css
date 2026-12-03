@@ -1,0 +1,9 @@
+.page { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.7; overflow-wrap: anywhere; }
+.page h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.15; margin: 2rem 0 1.5rem; }
+.page h2 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 1rem; }
+.page h3 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
+.page p { margin: 0 0 1rem; }
+.page section { margin-top: 3rem; scroll-margin-top: 2rem; }
+.page a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.page a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.page footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid currentColor; }

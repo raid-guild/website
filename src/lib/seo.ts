@@ -39,7 +39,7 @@ export const canonicalUrl = (path: string) => (path === "/" ? `${SITE_ORIGIN}/` 
 
 // The routes listed in the sitemap once the site is indexable.
 // The two canonical public pages (November 10): Hire the DAO at "/", Join the DAO at /community.
-export const PUBLIC_ROUTES = ["/", "/community"] as const;
+export const PUBLIC_ROUTES = ["/", "/community", "/services/ai-workflows"] as const;
 
 // --- Structured data (schema.org JSON-LD) ---
 // Only facts already published on the site: the name, the domain, the logo, the
@@ -98,6 +98,17 @@ export function serviceNodes(path: string, cards: { title: { lead: { text: strin
 }
 
 export const graph = (...nodes: object[]) => ({ "@context": "https://schema.org", "@graph": nodes });
+
+// Generated from the same active content as the visible FAQ.
+export function faqNode(path: string, items: { question: { text: string }; answer: { text: string } }[]) {
+  return {
+    "@type": "FAQPage", "@id": `${canonicalUrl(path)}#faq`,
+    mainEntity: items.map(({ question, answer }) => ({
+      "@type": "Question", name: plain(question.text),
+      acceptedAnswer: { "@type": "Answer", text: plain(answer.text) },
+    })),
+  };
+}
 
 // JSON for a <script type="application/ld+json">: "<" is escaped so no text
 // can close the script element.
