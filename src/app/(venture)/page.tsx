@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Hero from "@/components/venture/sections/Hero";
 import GuildTicker from "@/components/venture/sections/GuildTicker";
 import PreviousWorks from "@/components/venture/sections/PreviousWorks";
@@ -13,7 +14,7 @@ import { clientsCreed, clientsFaq, clientsHero, clientsInquiry, clientsMeta, cli
 import { buildersClients, peopleClients } from "@/lib/narrative/shared";
 import { crewHorizontal, foundryPortrait } from "@/lib/data/illustrations";
 import { forAudience } from "@/lib/narrative/public";
-import { canonicalUrl, graph, jsonLd, organizationNode, serviceNodes, webPageNode, websiteNode, X_HANDLE } from "@/lib/seo";
+import { canonicalUrl, faqNode, graph, jsonLd, serviceNodes, webPageNode, X_HANDLE } from "@/lib/seo";
 
 // The October 23 Hire composition (40f3910), reordered November 2: hero →
 // services gallery (replaces the services accordion) → previous works →
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
 
 // Organization, WebSite, this page and the six services exactly as the services
 // gallery shows them (lib/seo.ts; November 10).
-const structuredData = graph(organizationNode, websiteNode, webPageNode("/", SEO_TITLE, SEO_DESCRIPTION), ...serviceNodes("/", forAudience(clientsServiceGallery).cards));
+const structuredData = graph(webPageNode("/", SEO_TITLE, SEO_DESCRIPTION), ...serviceNodes("/", forAudience(clientsServiceGallery).cards), faqNode("/", forAudience(clientsFaq).items));
 
 export default function HomePage() {
   return (
@@ -54,6 +55,7 @@ export default function HomePage() {
       <Hero content={forAudience(clientsHero)} grouped curtain still />
       <GuildTicker />
       <FeatureGallery id="spears" anchors={["services", "capabilities"]} content={forAudience(clientsServiceGallery)} tone="services" />
+      <p style={{ padding: "1.5rem", textAlign: "center" }}><Link href="/services/ai-workflows">Explore AI Bootstrap and Custom AI Engineering</Link></p>
       <ClientReasons id="why-raidguild" content={forAudience(clientsReasons)} />
       <PreviousWorks content={forAudience(clientsPreviousWorks)} rotate />
       <BuilderNetwork content={forAudience(buildersClients)} illustration={crewHorizontal} masonry />

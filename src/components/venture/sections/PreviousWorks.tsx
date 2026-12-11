@@ -33,7 +33,7 @@ export default function PreviousWorks({ content, rotate = false }: { content: Pr
   const [focused, setFocused] = useState(false);
   const [visible, setVisible] = useState(false);
   const [still, setStill] = useState(true);
-  const sectionRef = useRef<HTMLElement>(null);
+  const showcaseRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!rotate) return;
@@ -41,9 +41,9 @@ export default function PreviousWorks({ content, rotate = false }: { content: Pr
     const update = () => setStill(motion.matches);
     update();
     motion.addEventListener("change", update);
-    const section = sectionRef.current;
-    const observer = section ? new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.35 }) : null;
-    if (section) observer?.observe(section);
+    const showcase = showcaseRef.current;
+    const observer = showcase ? new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.35 }) : null;
+    if (showcase) observer?.observe(showcase);
     return () => { motion.removeEventListener("change", update); observer?.disconnect(); };
   }, [rotate]);
 
@@ -89,16 +89,16 @@ export default function PreviousWorks({ content, rotate = false }: { content: Pr
 
   return (
     <section
-      ref={sectionRef}
       id="case-studies"
       className={`${audience.section} ${styles.showcase}`}
       aria-labelledby="previous-title"
-      onFocus={rotate ? (event) => { if ((event.target as HTMLElement).matches(":focus-visible")) setFocused(true); } : undefined}
-      onBlur={rotate ? (event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setFocused(false); } : undefined}
     >
       <h2 id="previous-title" className={styles.showcaseTitle}><CopyText copy={content.title.lead} />{" "}<br /><em><CopyText copy={content.title.em} /></em></h2>
       <div
+        ref={showcaseRef}
         className={styles.showcaseStage}
+        onFocus={rotate ? (event) => { if ((event.target as HTMLElement).matches(":focus-visible")) setFocused(true); } : undefined}
+        onBlur={rotate ? (event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setFocused(false); } : undefined}
         onPointerEnter={rotate ? (event) => { if (event.pointerType === "mouse") setHovering(true); } : undefined}
         onPointerLeave={rotate ? (event) => { if (event.pointerType === "mouse") setHovering(false); } : undefined}
       >
@@ -117,6 +117,24 @@ export default function PreviousWorks({ content, rotate = false }: { content: Pr
         </div>
         <LogoMarquee {...marquee} reverse decorative className={styles.marqueeSecondary} />
       </div>
+      <ul className={styles.projectList} aria-label="All projects">
+        {works.map((item) => {
+          const summary = (
+            <>
+              <h3><CopyText copy={item.name} /></h3>
+              {item.description && <p><CopyText copy={item.description} /></p>}
+              <NarrativeAnchor link={item.link} className={styles.readMore}>
+                <CopyText copy={item.link.label} /><span className={styles.srOnly}> (opens the {item.name.text} website)</span>
+              </NarrativeAnchor>
+            </>
+          );
+          return (
+            <li key={item.id} className={styles.projectSummary}>
+              {item.pending ? <ReviewFlag id={item.pending.id} reason="claim" note={`${item.pending.text}. ${item.pending.note ?? ""}`.trim()} block>{summary}</ReviewFlag> : summary}
+            </li>
+          );
+        })}
+      </ul>
     </section>
   );
 }

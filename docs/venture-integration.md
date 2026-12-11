@@ -1420,3 +1420,18 @@ keeps the dark green. Audit: every link and button on `/` and `/community` in Ni
 tokens. This was the only green CTA; none remain. `tests/cta-contrast.test.mjs` pins it.
 Shipped as a separate hotfix (`fix/night-moloch-cta-navy` from `main` `8164bf6`): PR #111 was squash-merged and deployed
 before this commit reached it, so production kept the dark-green Night CTA.
+
+## 2026-12-03 · Scoped AEO implementation proposal
+
+Owner approved current upstream main as the baseline for this isolated hosted AEO PR, waiving the unavailable October 23 baseline for this scope only. Add a dedicated business-AI workflow service route, homepage discovery link, production sitemap entry and FAQ schema derived from current visible content. Reuse existing inquiry routing; no fabricated pricing or case outcomes. Keep chat noindex and DNS/hosting untouched. HTTP already returns 308 to HTTPS. Root audit artifacts capture checks and publication blockers. No merge/deploy authorized in this step.
+
+
+## 2026-12-11 — request #5057 consolidated AEO implementation
+
+Operator scope v2 authorizes current main 5509724 and runtime checkout as baseline, superseding historical paths/October reference for this task. Reuse PR #113 at dcf3416; no competing PR. Implementation f921cf6e68965bc978934c5ab2c60ee7b04d6449: exact approved opening; append approved gaming FAQ to preserve existing editorial ids, always visible; expose existing nine project descriptions/links beneath carousel without inventing facts or adding images. Shared Organization/WebSite graph moves to root head, with stable ids and references retained in page graphs (homepage, community, AI route); one entity per document, no pathname-dependent dynamic root layout. /hire 404 confirmed and replaced by minimal 308 to existing inquiry, query preserved. Existing AI service page/link/sitemap retained.
+
+Fresh production checks found no broken approved social/logo/OG links or responsive image optimizer failure; robots/indexing policy retained. Contemporary MetaCartel founder interview (2019-12-11) and ecosystem update (2020-02-06) support origin wording; exact source URLs and technical/browser evidence in root seo-aeo-audit.md/json. No artwork changes, migrations, secondary-property edits, merge or deployment.
+
+Technical checks pass (156 tests, 18 focused SEO/routes after redirect, tsc, lint with one existing warning, 19-page build). Browser baseline/candidate at 1440/390 Day/Night and 3 hydrated routes pass. Initial symlink baseline build and networkidle capture failed before successful documented reruns. October 23 parity not verified. Separate preliminary implementation review found no blocking defects; Site verify/local-code-review still required.
+
+Push held because PR #113 has Vercel deployment checks and operator prohibits previews. Branch-only suppression prepared outside repo, awaiting explicit authorization under AGENTS.md; no deployment configuration changed. Publication remains subject to final human review, existing AI offer/layout review and separately authorized live release checks.

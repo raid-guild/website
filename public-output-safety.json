@@ -1,0 +1,5 @@
+{
+  "sanitizedText": "",
+  "changes": [],
+  "blockers": [{"type":"human_review","severity":"high","reason":"Offer copy needs delivery-owner review and rendered-layout approval before publication. This implementation is a draft PR only; no secrets, private client details, invented prices, metrics or security guarantees were added.","suggestedResolution":"Review service-page source and browser evidence, approve scope wording, then authorize release separately. No publication text is cleared by this gate."}]
+}
