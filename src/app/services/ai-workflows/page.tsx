@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { canonicalUrl, graph, jsonLd, organizationNode, ROBOTS, webPageNode, websiteNode, X_HANDLE } from "@/lib/seo";
+import { canonicalUrl, graph, jsonLd, organizationNode, ROBOTS, webPageNode, X_HANDLE } from "@/lib/seo";
 import styles from "./page.module.css";
 
 const path = "/services/ai-workflows";
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export default function AiWorkflowsPage() {
-  const data = graph(organizationNode, websiteNode, webPageNode(path, title, description), {
+  const data = graph(webPageNode(path, title, description), {
     "@type": "Service", "@id": `${canonicalUrl(path)}#service`, name: "AI workflows for businesses", description,
     provider: { "@id": organizationNode["@id"] }, url: canonicalUrl(path),
   });

@@ -94,6 +94,7 @@
 .faqList { border-bottom: 1px solid var(--gal-edge); }
 .faqItem { border-top: 1px solid var(--gal-edge); }
 .faqQuestion { margin: 0; }
+.faqStaticQuestion { font: 700 18px/1.35 var(--font-body), sans-serif; padding: 16px 0; }
 :global(html) :global([data-audience]) .faqQuestion { font-family: var(--font-body), sans-serif !important; }
 .faqQuestion button { align-items: center; background: none; border: 0; color: inherit; cursor: pointer; display: flex; font: 700 18px/1.35 var(--font-body), sans-serif; gap: 16px; justify-content: space-between; min-height: 64px; padding: 16px 0; text-align: left; width: 100%; }
 

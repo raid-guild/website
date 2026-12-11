@@ -52,11 +52,11 @@ describe("editorial sections", () => {
     // The exclusions are review notes (link destinations), copy these pages do not render, and retired items.
     assert.ok(excluded.every((id) => /\.destination$|^clients\.inquiry\.(summary\.hint|summary\.hintOpen|coordinates\.\d|image\.alt)|^community\.guild\.metrics\.|^clients\.reasons\.items\.5\./.test(id)), excluded.join(", "));
     // v0.3 released with 295 editable fields; Tae's batch 02 retired Reason 6 (2 fields): 293 active;
-    // the footer's Portal Blog link (owner, November 10) adds one: 294.
-    assert.equal(originals.size, 294);
+    // the footer's Portal Blog link (owner, November 10) adds one: 294. Request #5057 adds the approved gaming question and answer: 296.
+    assert.equal(originals.size, 296);
     const pages = { "/": 0, "/community": 0, shared: 0 };
     for (const id of originals.keys()) pages[sectionFor(id).page]++;
-    assert.deepEqual(pages, { "/": 128, "/community": 143, shared: 23 });
+    assert.deepEqual(pages, { "/": 130, "/community": 143, shared: 23 });
   });
 
   test("a retired item keeps its ids (tombstone) and leaves the active registry; the others do not shift", () => {
@@ -79,7 +79,7 @@ describe("editorial sections", () => {
     }
     let all = 0;
     for (const section of EDITORIAL_SECTIONS) all += collectCopy(TREES[section.prefix]).filter((copy) => !/\.destination$/.test(copy.id)).length;
-    assert.equal(all - 13, 296, "the 295 v0.3 ids are all still in the source, plus the Portal Blog link (13 = items these pages do not render)");
+    assert.equal(all - 13, 298, "the 295 v0.3 ids are all still in the source, plus the Portal Blog link and gaming FAQ (13 = items these pages do not render)");
   });
 
   test("copy that is not shown as text is classified: alt text, screen-reader names, metadata", () => {

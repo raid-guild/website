@@ -21,11 +21,9 @@ const design = (text: string) => approved(text, "oct27-design");
 export const clientsHero: HeroContent = defineNarrative("clients.hero", {
   // No eyebrow (November 2, hero experiment): "Venture Beyond · Hire the DAO" and its dot were removed.
   title: { lead: design("Hard problems,"), em: design("working products"), long: true, plain: true },
-  // Tae's editorial reviews (she holds editorial authority; owner-approved): batch 01
-  // (November 9, sha256:1f3373b71bc5…) replaced the November 3 artboard wording, batch 02
-  // (November 10, sha256:9e1c68fabd01…) this line. The whole line is bold, as she wrote it.
+  // Request #5057: exact owner-approved entity definition; retain the editorial id.
   dek: approved(
-    "**Senior designers and engineers, for your next onchain product, digital experience, or AI workflow**",
+    "RaidGuild is a builder-owned collective of web3 and AI developers, designers, and strategists that builds products for protocols, DAOs, and startups. It formed in 2019 out of the MetaCartel network and is run as a DAO.",
     "owner-approval",
   ),
   paths: [
@@ -253,6 +251,12 @@ export const clientsFaq: FaqContent = defineNarrative("clients.faq", {
     faq("What is the process?", "Brief, then a scoping call, then a proposal, then the build with weekly demos, then handoff with docs and runbooks."),
     faq("How do payment and contracts work?", "Deliverables, responsibilities, payment terms, and milestones are agreed in writing before work begins. Any changes to scope are discussed before additional work proceeds. We can accept escrowed payments in stablecoins or accommodate ACH/Wire via our Marshall Islands DAO."),
     faq("What happens after launch?", "We hand over the code and documentation so your team can continue the work. Maintenance, support, and further development can be arranged separately."),
+    // Append to keep the existing questions' editorial ids stable.
+    {
+      question: approved("Is RaidGuild a gaming guild?", "owner-approval"),
+      answer: approved("No. RaidGuild is a software development collective. Teams hire us for smart contract development, dapp and frontend builds, DAO tooling, and product design.", "owner-approval"),
+      alwaysVisible: true,
+    },
   ],
 } satisfies FaqContent);
 

@@ -55,11 +55,14 @@ export const organizationNode = {
   "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: SITE_NAME,
+  alternateName: ["Raid Guild", "RaidGuild DAO"],
   url: `${SITE_ORIGIN}/`,
   logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/images/raidguild-logo.svg` },
-  description: "A builder-owned community of creative and technical people sharing knowledge, exploring technology, and building together since 2019.",
+  description: "RaidGuild is a builder-owned collective of web3 and AI developers, designers, and strategists that builds products for protocols, DAOs, and startups.",
   foundingDate: "2019",
-  sameAs: ["https://github.com/raid-guild", "https://x.com/RaidGuild"],
+  knowsAbout: ["Smart contract development", "Web3 development", "DAO development", "dApp development", "Web3 product design", "Applied AI"],
+  sameAs: ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org"],
+  contactPoint: { "@type": "ContactPoint", contactType: "sales", url: `${SITE_ORIGIN}/#project-inquiry` },
 };
 
 export const websiteNode = {
