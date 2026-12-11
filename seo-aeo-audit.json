@@ -1,21 +1,136 @@
 {
-  "outcome": "blocked",
-  "revision": "service-page-sha256:91dc5523eff793b5c2957fe7a46f83c256bdaa302862f12a79e3c4584e96d9e2",
-  "date": "2026-12-03",
+  "outcome": "implementation-validated-awaiting-push",
+  "request": 5057,
+  "date": "2026-12-11",
+  "revision": "f921cf6e68965bc978934c5ab2c60ee7b04d6449",
+  "branch": "radiant/ai-workflow-service",
+  "pr": "https://github.com/raid-guild/website/pull/113",
+  "baseline": "5509724977b16701cb3824097330dc438b74a808",
+  "preservedPrHead": "dcf341692314db7e0dadc813528024a081a94898",
+  "fileHashes": {
+    "next.config.ts": "8219c39563aa861d5b427a2b7ec5c5fdadd0a4e8bd8c5834bd735f8bf84615fb",
+    "package.json": "a6c9d19bcc99f41fb4a2219c445b3b544863062f759f9c1f81b5311cc5be2c8e",
+    "src/app/(venture)/community/page.tsx": "337b4f633f693f4525d3abe595570a30354e2bcd0d30577478991541bd264b72",
+    "src/app/(venture)/page.tsx": "12b7ea23932cae1d6248ae7c1dc73aedcd80a27015ec3216860ab5097f910c79",
+    "src/app/layout.tsx": "e9bead29c21dd8fc06f4d6b9d19cb861f09be47069885b49cfc2efe52b7cf9d0",
+    "src/app/services/ai-workflows/page.tsx": "72170d5705c2756e09f1a512c172a26e9c1b03e92fa653ed82d55979e43f6b5e",
+    "src/components/venture/gallery.module.css": "8330e1ce6b34bf8188ef80cfd5cd1e8d5b9c5a01ce56455e68d551456017c76f",
+    "src/components/venture/sections/Faq.tsx": "a71c6be73291141b88dfcafb8bbc2acf21ae3a66f0d4c9a636b7d75b07ec9cef",
+    "src/components/venture/sections/PreviousWorks.tsx": "7ed3e19de2bc0dfe34693769f24caf8e87581d6d9f3930bc70737be4e0018dde",
+    "src/components/venture/showcase.module.css": "84610cbb476df1684c308e0cfa0ee334e0bf6fd1016e701c2ac66b9070cb8c44",
+    "src/lib/narrative/clients.ts": "0d26cc2ccd2c4173c0df1321c944000cdb9c4750326876f1bb833a20c82ab3a6",
+    "src/lib/narrative/types.ts": "25cb75c4df823cca21842d270961acdd9dbf9555c54ce7b80cff5b4f2aa7bb39",
+    "src/lib/seo.ts": "4e0d16b3f67530317c1d7d0e5919bb991d25317ea93e7b3128b32c49c40bc453",
+    "tests/editorial.test.mjs": "4e6898c00bcc9c97bce796526e9f3cf5c7c3280adb15f617e665205e40bfd2ce",
+    "tests/narrative.test.mjs": "e57ac2b68eb29d5496d5800ddfff2cf37d4b4243ca6ce0cb8a902e6ea49d4654",
+    "tests/routes.test.mjs": "53a20f1cf2c559c3ae3a32ce2ba7ec2a0c37b1f92a5281e88c96632c7f483e7d",
+    "tests/seo.test.mjs": "89f0dbadbe468c85e6f67fff1e82a87aa17e991cba162e546038d36bfc279e76"
+  },
   "checks": [
-    {"check": "title-h1-canonical", "outcome": "pass", "evidence": "Browser: HTTP 200, one H1, canonical https://www.raidguild.org/services/ai-workflows at 390px and 1440px."},
-    {"check": "responsive", "outcome": "pass", "evidence": "No horizontal overflow at 390px and 1440px; not an October 23 visual-parity comparison."},
-    {"check": "faq-consistency", "outcome": "pass", "evidence": "faqNode reads the same forAudience(clientsFaq).items as the accordion; six focused SEO tests passed, including exact text and script escaping. Browser found FAQPage in homepage JSON-LD."},
-    {"check": "metadata", "outcome": "pass", "evidence": "Page exports title, description, canonical, OpenGraph/Twitter image and shared production-only ROBOTS gate. Image reused from existing homepage; no new imagery."},
-    {"check": "discovery", "outcome": "pass", "evidence": "Homepage link added; PUBLIC_ROUTES includes service route. Production sitemap output still requires post-merge verification; preview sitemap intentionally empty."},
-    {"check": "links", "outcome": "pass", "evidence": "Live Bootstrap offerings and homepage return 200. Existing inquiry anchor used; no real inquiry submitted."},
-    {"check": "http", "outcome": "pass", "evidence": "Live apex HTTP returns 308 Location https://raidguild.org/. No configuration change needed."},
-    {"check": "technical", "outcome": "pass", "evidence": "146 tests passed; explicit SEO suite 6/6 passed; TypeScript passed; lint 0 errors/1 existing warning; production build generated 19 pages."},
-    {"check": "author-and-dates", "outcome": "not_applicable", "evidence": "Institutional service page, not a dated article. Publisher is Organization; no invented author or modification date."}
+    {
+      "check": "approved-definition",
+      "outcome": "pass",
+      "evidence": "Exact approved paragraph is the first #top paragraph in initial HTML and visible with JavaScript disabled at 1440/390, light/dark. Editorial id clients.hero.dek preserved."
+    },
+    {
+      "check": "visible-gaming-faq",
+      "outcome": "pass",
+      "evidence": "Exact approved question/answer is always visible without clicking or hydration. Existing six FAQ ids retained; new question appended as item 6. Other disclosure keyboard behavior unchanged."
+    },
+    {
+      "check": "shared-organization-in-head",
+      "outcome": "pass",
+      "evidence": "One Organization and WebSite in initial head of /, /community and /services/ai-workflows. Page graphs reference stable ids; six homepage Service providers preserved. Approved aliases, description, foundingDate, knowsAbout, sameAs and contactPoint verified."
+    },
+    {
+      "check": "faq-consistency",
+      "outcome": "pass",
+      "evidence": "All seven FAQPage entries equal the same published FAQ data. Browser confirms matching headings/answers, unit tests cover formatting and safe script escaping."
+    },
+    {
+      "check": "project-evidence",
+      "outcome": "pass",
+      "evidence": "All nine existing approved descriptions and destination links match narrative data exactly in the visible initial-HTML project list. No new client, result or metric claims. Existing carousel retained; independent preliminary review checked rotation and keyboard focus pause."
+    },
+    {
+      "check": "hire-compatibility",
+      "outcome": "pass",
+      "evidence": "Production recheck confirmed 404. Candidate returns 308 to /?utm_source=aeo#project-inquiry, preserving query and existing form behavior. Browser follows to visible anchor; no real inquiry submitted."
+    },
+    {
+      "check": "metadata-indexing-discovery",
+      "outcome": "pass",
+      "evidence": "One H1, canonical URLs and noindex on local candidate routes; preview sitemap empty. Explicit fresh-process production indexing tests include only /, /community, /services/ai-workflows. Existing robots crawler policy preserved, chat remains excluded/noindex. AI service content, homepage link and sitemap entry from PR #113 preserved."
+    },
+    {
+      "check": "official-links-and-history",
+      "outcome": "pass",
+      "evidence": "Fresh production HTTP: approved four sameAs and existing SVG logo all 200. Official handbook social links confirm account identity. Contemporary 2019 MetaCartel founder interview plus 2020 ecosystem update support formation/network wording; public launch in 2020 is distinct."
+    },
+    {
+      "check": "responsive-and-baseline",
+      "outcome": "pass",
+      "evidence": "11 browser scenarios: baseline/candidate / at 1440x1000 and 390x1000, light/dark, Hire audience, JavaScript disabled; hydrated /, /community and AI service at 390x844. No horizontal overflow, one H1, no hydrated page errors. Screenshots reviewed against clean main; longer hero copy moves heading upward as intended. Mobile project list stacks; FAQ answer readable."
+    },
+    {
+      "check": "images-and-robots-recheck",
+      "outcome": "pass",
+      "evidence": "Both existing OG images return 200 with correct 1731x909 dimensions. Representative hero PNG 1819874 bytes optimizes to 229614-byte WebP at w1920 and 86674 at w750; service PNG 2291482 optimizes to 93716 bytes. No confirmed image/robots fault requiring source changes. No artwork or hosting cache policy changed."
+    },
+    {
+      "check": "technical",
+      "outcome": "pass",
+      "evidence": "Bun 1.4.5 frozen install, bun run test 156/156, explicit SEO+routes 18/18 after /hire addition, tsc --noEmit --incremental false exit 0, lint 0 errors/1 pre-existing HeaderJoin ThemeAnchor warning, production build 19/19, diff --check clean."
+    },
+    {
+      "check": "claims-review",
+      "outcome": "review-required",
+      "evidence": "bun run review:claims exit 0: homepage 43 claims/51 wording, community 49/90, shared 0/6. Existing unresolved narrative claims are unchanged; new identity/gaming copy uses operator-approved text."
+    }
   ],
   "blockers": [
-    {"severity": "high", "check": "human-review", "evidence": "Delivery-owner review of offer wording and rendered layout remains required; merged marketing copy was a proposal, not confirmation of all commitments."},
-    {"severity": "high", "check": "live-verification", "evidence": "No merge or deployment performed. New public URL, indexing, live JSON-LD and production sitemap must be verified after owner-approved release."}
+    {
+      "severity": "high",
+      "check": "push-without-deployment",
+      "evidence": "PR #113 has Vercel deployment checks (last head deployment completed). No branch suppression is configured in the repo. Explicit no-preview-deploy instruction and AGENTS.md prohibition on unapproved deployment config changes require a resolution before push. Proposed vercel.json git.deploymentEnabled[\"radiant/ai-workflow-service\"]=false is prepared outside repo; authorization pending."
+    },
+    {
+      "severity": "high",
+      "check": "human-review",
+      "evidence": "Delivery-owner review of preserved AI offer wording and rendered layout remains required, plus final human review of combined scope. No merge/deploy authorized."
+    },
+    {
+      "severity": "high",
+      "check": "live-verification",
+      "evidence": "Candidate is local only. New URL/indexing/live JSON-LD/production sitemap must be verified after a separately authorized release."
+    }
   ],
-  "warnings": ["No AI-answer scores, ranking gains, Lighthouse scores or certification claims.", "Chat remains noindex unchanged.", "Initial tests without Bun failed in editorial CLI subprocesses; rerun with Bun passed all 146."]
+  "limitations": [
+    "Site verify and local-code-review workflow steps have not run for this revision; preliminary subagent review is not a substitute.",
+    "October 23 visual/editorial parity: not verified; current main explicitly authorized as comparison baseline. No pixel identity claim.",
+    "Static screenshot capture blocked video requests; loading controls and fixed overlays are capture limitations. JavaScript-disabled theme applied by browser evaluation.",
+    "Initial baseline build with out-of-root node_modules symlink failed; independent frozen install and rebuild passed. First browser networkidle wait timed out; DOM-ready/static capture rerun passed.",
+    "No exhaustive all-image audit, Lighthouse, public Rich Results Test or AI/ranking/result inclusion claims. Large existing poster PNGs and generic noindex chat sharing metadata remain review opportunities, not speculative fixes."
+  ],
+  "sources": [
+    "https://handbook.raidguild.org/docs/overview/social-media",
+    "https://medium.com/metacartel/meet-odyssy-the-dao-launchers-d25fea4e169f",
+    "https://medium.com/metacartel/metacartel-ecosystem-update-2020-90713dbf8f01",
+    "https://medium.com/metacartel/metacartel-2020-recap-1980524ad8da",
+    "https://vercel.com/docs/project-configuration/git-configuration"
+  ],
+  "evidence": [
+    "implementation-browser-results.json",
+    "implementation-raw-results.json",
+    "production-evidence.json",
+    "production-followup.json",
+    "implementation-preliminary-review.json"
+  ],
+  "preview": {
+    "kind": "local-only",
+    "baseline": "http://127.0.0.1:3107",
+    "candidate": "http://127.0.0.1:3108",
+    "servers": "stopped at session close"
+  },
+  "publication": "blocked-pending-human-review-and-separate-release-authorization"
 }
