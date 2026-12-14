@@ -12,7 +12,7 @@ import "./venture-beyond.css";
 import { Providers } from "@/providers/providers";
 import VercelAnalytics from "@/components/VercelAnalytics";
 import { themeBootScript } from "@/lib/theme";
-import { ASSET_ORIGIN, ROBOTS, SITE_ORIGIN, X_HANDLE } from "@/lib/seo";
+import { ASSET_ORIGIN, graph, jsonLd, organizationNode, websiteNode, ROBOTS, SITE_ORIGIN, X_HANDLE } from "@/lib/seo";
 
 export const metadata: Metadata = {
   // Relative share images resolve on the serving host; canonical URLs are absolute (lib/seo.ts).
@@ -52,6 +52,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Shared entities live once in the initial head; page graphs refer to these stable ids. */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(graph(organizationNode, websiteNode)) }} />
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         {/* Venture Beyond display faces (src/app/venture-beyond.css), preloaded as next/font did for Last Duel. */}
         <link rel="preload" href="/fonts/venture-beyond/VentureBeyond-Latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />

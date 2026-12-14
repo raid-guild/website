@@ -39,7 +39,7 @@ export const canonicalUrl = (path: string) => (path === "/" ? `${SITE_ORIGIN}/` 
 
 // The routes listed in the sitemap once the site is indexable.
 // The two canonical public pages (November 10): Hire the DAO at "/", Join the DAO at /community.
-export const PUBLIC_ROUTES = ["/", "/community"] as const;
+export const PUBLIC_ROUTES = ["/", "/community", "/services/ai-workflows"] as const;
 
 // --- Structured data (schema.org JSON-LD) ---
 // Only facts already published on the site: the name, the domain, the logo, the
@@ -55,11 +55,14 @@ export const organizationNode = {
   "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: SITE_NAME,
+  alternateName: ["Raid Guild", "RaidGuild DAO"],
   url: `${SITE_ORIGIN}/`,
   logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/images/raidguild-logo.svg` },
-  description: "A builder-owned community of creative and technical people sharing knowledge, exploring technology, and building together since 2019.",
+  description: "RaidGuild is a builder-owned collective of web3 and AI developers, designers, and strategists that builds products for protocols, DAOs, and startups.",
   foundingDate: "2019",
-  sameAs: ["https://github.com/raid-guild", "https://x.com/RaidGuild"],
+  knowsAbout: ["Smart contract development", "Web3 development", "DAO development", "dApp development", "Web3 product design", "Applied AI"],
+  sameAs: ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org"],
+  contactPoint: { "@type": "ContactPoint", contactType: "sales", url: `${SITE_ORIGIN}/#project-inquiry` },
 };
 
 export const websiteNode = {
@@ -98,6 +101,17 @@ export function serviceNodes(path: string, cards: { title: { lead: { text: strin
 }
 
 export const graph = (...nodes: object[]) => ({ "@context": "https://schema.org", "@graph": nodes });
+
+// Generated from the same active content as the visible FAQ.
+export function faqNode(path: string, items: { question: { text: string }; answer: { text: string } }[]) {
+  return {
+    "@type": "FAQPage", "@id": `${canonicalUrl(path)}#faq`,
+    mainEntity: items.map(({ question, answer }) => ({
+      "@type": "Question", name: plain(question.text),
+      acceptedAnswer: { "@type": "Answer", text: plain(answer.text) },
+    })),
+  };
+}
 
 // JSON for a <script type="application/ld+json">: "<" is escaped so no text
 // can close the script element.

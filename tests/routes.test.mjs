@@ -68,6 +68,10 @@ describe("legacy ?audience= links", () => {
 });
 
 describe("canonical routes (November 10, 2026): Hire the DAO at /", () => {
+  test("/hire permanently redirects to the existing inquiry without adding a new intake", async () => {
+    const redirects = await nextConfig.redirects();
+    assert.deepEqual(redirects.find(rule => rule.source === "/hire"), { source: "/hire", destination: "/#project-inquiry", permanent: true });
+  });
   test("/agency and /clients, and everything below them, redirect permanently to /", async () => {
     const redirects = await nextConfig.redirects();
     const moved = redirects.filter((rule) => /^\/(agency|clients)/.test(rule.source));

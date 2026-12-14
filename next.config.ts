@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Request #5057: legacy hiring links reach the existing inquiry experience.
+      { source: "/hire", destination: "/#project-inquiry", permanent: true },
       {
         source: "/join",
         destination: "https://portal.raidguild.org/join",

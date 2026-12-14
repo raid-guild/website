@@ -1,5 +1,23 @@
 # STATUS
 
+## Request #5057 · 2026-12-11 UTC — local implementation, push held
+
+This request-specific record supersedes the historical environment below for this task only.
+
+- Worktree: `/data/workspaces/raidguild-website/cr-5057`; branch: `radiant/ai-workflow-service`. Implementation HEAD: `f921cf6e68965bc978934c5ab2c60ee7b04d6449` (parent PR head `dcf3416`). The subsequent documentation-only commit contains this close record; source remains the audited implementation. Starting runtime branch was clean at `5509724`; existing PR branch reused without overwriting remote work.
+- Authority: canonical consolidated-aeo-scope-v2.md and operator approval authorize implementation, local validation, commits and PR #113 update against current main `5509724`. Historical macOS checkout/October 23 reference superseded for this task. No merge or deploy, including preview/staging.
+- Changed: homepage identity/FAQ data (`src/lib/narrative/clients.ts`, types), permanent FAQ rendering/styles, visible project list in `PreviousWorks.tsx`/`showcase.module.css`, enriched `src/lib/seo.ts`, shared head graph in `src/app/layout.tsx` with three page graphs deduplicated; `next.config.ts` /hire redirect; focused tests and test script. PR #113 AI page/link/sitemap preserved. Audit files refreshed; no artwork/lockfile change.
+- Checks: Bun frozen install; test 156/156; explicit SEO/routes after redirect 18/18; tsc exit 0; lint 0 errors/one old ThemeAnchor warning; build 19/19; review:claims exit 0 with pre-existing flags (home 43/51, community 49/90, shared 0/6); raw HTML and 11 browser scenarios pass. Initial baseline symlink build failed, then independent install/build passed. Initial networkidle browser wait timed out, DOM-ready/static capture rerun passed.
+- Compared `/`, Hire audience, 1440 and 390 wide, Day/Night, baseline main vs candidate, JavaScript disabled. Exact new copy, static FAQ, nine project descriptions/links and responsive layout verified. Hydrated homepage/community/AI route smoke checks and preliminary separate code review pass. October 23 visual/editorial parity: **not verified**. See `seo-aeo-audit.md/json` for limits.
+- Close: all implementation changes committed locally; documentation/audits included in following docs commit. No push, PR source update, merge or deployment. Temporary local servers :3107/:3108 stopped.
+- Next priority: resolve Vercel automatic-preview conflict before pushing PR #113, then independent Site verify/local-code-review and final human review. Proposed branch-only suppression: `git.deploymentEnabled["radiant/ai-workflow-service"]=false`; not applied because deployment configuration requires explicit authorization.
+- Open questions: existing AI service delivery-owner review, post-release live verification, existing claims backlog. Large poster PNGs and noindex chat generic OG metadata observed but no speculative image/hosting changes made.
+
+
+## Scoped AEO PR · 2026-12-03
+
+Isolated hosted checkout `/tmp/raid-aeo-site`, branch `radiant/ai-workflow-service`, based on upstream main `5509724`. Owner explicitly approved this baseline instead of October 23 and authorized the scoped implementation/PR. Clean checkout at start; personal worktrees untouched. Added service page, homepage discovery link, sitemap route and same-source FAQ schema; see root seo-aeo-audit.md/json and public-output-safety.json. Tests 146/146, explicit SEO tests 6/6, TypeScript and build passed; lint 0 errors/1 existing warning. Browser: service 200, correct H1/canonical, no overflow at 390/1440px; homepage FAQ schema present. No historic visual/editorial parity claim. No merge, deployment, DNS or chat changes. Next: owner copy/layout review, then release and live indexing checks. Outreach drafts remain unfinished.
+
 Current state verified on **2026-11-10 (-0300), evening (editorial cycle 02 close)** from the repository, the remotes, GitHub and the live hosts. Everything
 below "Session log" is history; the sections in this first part are the source of truth.
 

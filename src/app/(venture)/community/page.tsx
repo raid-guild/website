@@ -18,7 +18,7 @@ import {
 import { buildersCommunity } from "@/lib/narrative/shared";
 import { crewHorizontal, foundryPortrait, molochArtwork, queenRaidaArtwork } from "@/lib/data/illustrations";
 import { forAudience } from "@/lib/narrative/public";
-import { canonicalUrl, graph, jsonLd, organizationNode, webPageNode, websiteNode, X_HANDLE } from "@/lib/seo";
+import { canonicalUrl, graph, jsonLd, webPageNode, X_HANDLE } from "@/lib/seo";
 
 // Join the DAO architecture (October 29, final pass; November 2, owner order):
 // hero → ideas into working systems (capability gallery, builder side) →
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 
 // Organization, WebSite and this page (lib/seo.ts; November 10). The page name is
 // the title as it appears in search ("Join the DAO | RaidGuild").
-const structuredData = graph(organizationNode, websiteNode, webPageNode("/community", `${communityMeta.title.text} | RaidGuild`, DESCRIPTION));
+const structuredData = graph(webPageNode("/community", `${communityMeta.title.text} | RaidGuild`, DESCRIPTION));
 
 // November 3: /community has its own capability gallery (the same six
 // capabilities, framed for builders, with community links and no inquiry) and

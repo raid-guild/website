@@ -190,7 +190,7 @@ export type FaqContent = {
   // Optional since November 3 (owner): the /clients FAQ has no section label.
   label?: Copy;
   title: Title;
-  items: { question: Copy; answer: Copy }[];
+  items: { question: Copy; answer: Copy; alwaysVisible?: boolean }[];
 };
 
 // Client reasons (November 3, /clients): "Why should I choose RaidGuild for

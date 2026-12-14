@@ -42,6 +42,14 @@ export default function Faq({ id, content, illustration }: { id: string; content
       </div>
       <div className={styles.faqList}>
         {content.items.map((item, index) => {
+          if (item.alwaysVisible) return (
+            <div key={item.question.id} className={styles.faqItem}>
+              <h3 id={`${base}-q${index}`} className={`${styles.faqQuestion} ${styles.faqStaticQuestion}`}><CopyText copy={item.question} /></h3>
+              <div className={styles.faqAnswer} aria-labelledby={`${base}-q${index}`}>
+                <p><Answer copy={item.answer} /></p>
+              </div>
+            </div>
+          );
           const expanded = open === index;
           return (
             <div key={item.question.id} className={styles.faqItem}>
