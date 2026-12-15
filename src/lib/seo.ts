@@ -39,7 +39,7 @@ export const canonicalUrl = (path: string) => (path === "/" ? `${SITE_ORIGIN}/` 
 
 // The routes listed in the sitemap once the site is indexable.
 // The two canonical public pages (November 10): Hire the DAO at "/", Join the DAO at /community.
-export const PUBLIC_ROUTES = ["/", "/community", "/services/ai-workflows"] as const;
+export const PUBLIC_ROUTES = ["/", "/community", "/services/ai-workflows", "/onchain"] as const;
 
 // --- Structured data (schema.org JSON-LD) ---
 // Only facts already published on the site: the name, the domain, the logo, the
@@ -58,7 +58,7 @@ export const organizationNode = {
   alternateName: ["Raid Guild", "RaidGuild DAO"],
   url: `${SITE_ORIGIN}/`,
   logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/images/raidguild-logo.svg` },
-  description: "RaidGuild is a builder-owned collective of web3 and AI developers, designers, and strategists that builds products for protocols, DAOs, and startups.",
+  description: "RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.",
   foundingDate: "2019",
   knowsAbout: ["Smart contract development", "Web3 development", "DAO development", "dApp development", "Web3 product design", "Applied AI"],
   sameAs: ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org"],

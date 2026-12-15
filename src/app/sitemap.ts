@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (!INDEXABLE) return [];
   return PUBLIC_ROUTES.map((path) => ({
     url: canonicalUrl(path),
-    changeFrequency: path === "/" ? "weekly" : "monthly",
-    priority: path === "/" ? 1 : 0.8,
+    // Omit lastModified until a reviewed per-page content revision is recorded.
+    // Shared-layout/build timestamps do not establish a page's content history.
   }));
 }

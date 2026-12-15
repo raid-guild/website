@@ -58,9 +58,6 @@ const spear = (title: string) => {
     link: {
       label: existing(record.cta),
       href: record.href,
-      ...(record.href.includes("railway.app")
-        ? { destination: claim("Practice site on a temporary Railway address", "existing-site", `Links to ${record.href}. Confirm the public address for the onchain practice.`) }
-        : {}),
     },
   };
 };
@@ -187,9 +184,9 @@ export const clientsServiceGallery: FeatureGalleryContent = defineNarrative("cli
     {
       label: wording("Onchain"),
       title: { lead: wording("Smart contracts,", "Service name from the November 2 brief (“Smart contracts and onchain systems”), on two lines. Confirm."), em: wording("onchain systems", "Service name from the November 2 brief. Confirm.") },
-      body: claim("Smart contracts and onchain infrastructure, from contract design to user interface. Our work includes projects for Pocket Network, YieldNest, and Hypercerts.", "draft", `${clientNote} “Since 2019” is the Onchain practice's copy; the three clients are in the showcase.`),
+      body: claim("One senior team builds the smart contracts and dApp frontend together. Our work includes projects for Pocket Network, YieldNest, and Hypercerts.", "draft", `${clientNote} Integrated delivery sentence approved for request #5214; the three clients are in the showcase.`),
       image: { src: "/images/illustrations/hire/02-floating-modular-space-city-workshop.png", width: 1448, height: 1086, fit: "contain" },
-      link: { label: existing(onchain.cta), href: onchain.href, destination: claim("Railway production URL", "existing-site", "The practice link points to a railway.app deployment. Confirm the public URL.") },
+      link: { label: existing(onchain.cta), href: onchain.href },
     },
     serviceCard("AI Solutions & Automation", "Applied AI", "and automation", "Applied AI",
       "Reduce repetitive work with AI workflows built into the tools your team already uses. Forward deployed engineers sit inside your stack, with human review where it matters.",
@@ -254,8 +251,16 @@ export const clientsFaq: FaqContent = defineNarrative("clients.faq", {
     // Append to keep the existing questions' editorial ids stable.
     {
       question: approved("Is RaidGuild a gaming guild?", "owner-approval"),
-      answer: approved("No. RaidGuild is a software development collective. Teams hire us for smart contract development, dapp and frontend builds, DAO tooling, and product design.", "owner-approval"),
+      answer: approved("No. RaidGuild is a builder-owned web3 and applied-AI software development collective, formed in 2019 out of the MetaCartel network and run as a DAO.", "owner-approval"),
       alwaysVisible: true,
+    },
+    {
+      question: approved("How is RaidGuild different from a traditional web3 agency?", "owner-approval"),
+      answer: approved("RaidGuild is a builder-owned collective run as a DAO. We assemble a dedicated senior team around each project, drawing on the Guild’s shared experience.", "owner-approval"),
+    },
+    {
+      question: approved("Do you do smart contract audits?", "owner-approval"),
+      answer: approved("No. We build and test smart contracts; independent third-party security audits are separate.", "owner-approval"),
     },
   ],
 } satisfies FaqContent);
@@ -292,7 +297,7 @@ export const clientsCreed: CreedContent = defineNarrative("clients.creed", {
 export const clientsMeta: PageMetaContent = defineNarrative("clients.meta", {
   title: approved("RaidGuild | Smart Contracts, dApp & AI Development Studio", "owner-approval"),
   description: approved(
-    "Small senior teams for smart contracts, dApps, product design and applied AI. We've shipped work for Livepeer, Pokt Network, DAOHaus, Gitcoin and more. Start your project brief.",
+    "RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.",
     "owner-approval",
   ),
   shareTitle: approved("Hire RaidGuild: senior teams for hard onchain and AI builds", "owner-approval"),
