@@ -63,7 +63,7 @@ export default function FeatureGallery({ id, content, tone, anchors = [] }: { id
                 <p className={styles.cardLabel}><CopyText copy={card.label} /></p>
                 <h3 id={`${id}-card-${index}`} className={styles.cardTitle}><span><CopyText copy={card.title.lead} /></span>{" "}<br /><em><CopyText copy={card.title.em} /></em></h3>
                 <p className={styles.cardBody}><CopyText copy={card.body} /></p>
-                {card.link && <NarrativeAnchor link={card.link} className={styles.cardLink}><CopyText copy={card.link.label} /> <span aria-hidden="true">{card.link.href ? "↗" : "↓"}</span></NarrativeAnchor>}
+                {card.link && <NarrativeAnchor link={card.link} className={styles.cardLink}><CopyText copy={card.link.label} /> <span aria-hidden="true">{card.link.href ? (card.link.href.startsWith("/") ? "→" : "↗") : "↓"}</span></NarrativeAnchor>}
               </div>
             </article>
           </li>

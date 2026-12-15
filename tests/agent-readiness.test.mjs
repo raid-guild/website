@@ -8,6 +8,8 @@ describe("agent readiness", () => {
     for (const crawler of AI_CRAWLERS) assert.equal(ROBOTS_TEXT.match(new RegExp(`User-agent: ${crawler}`, "g"))?.length, 1);
     assert.match(ROBOTS_TEXT, new RegExp(`Content-Signal: ${CONTENT_SIGNAL}`));
     assert.doesNotMatch(ROBOTS_TEXT, /Disallow:/);
+    assert.doesNotMatch(ROBOTS_TEXT, /^Host:/m);
+    assert.match(ROBOTS_TEXT, /^Sitemap: https:\/\/www\.raidguild\.org\/sitemap\.xml$/m);
   });
 
   test("keeps llms.txt useful", async () => {
@@ -18,6 +20,8 @@ describe("agent readiness", () => {
     assert.match(llms, /\[Hire the DAO \(homepage\)\]\(https:\/\/www\.raidguild\.org\/\)/);
     assert.doesNotMatch(llms, /raidguild\.org\/agency|raidguild\.org\/#/, "no retired routes or anchors");
     assert.match(llms, /https:\/\/www\.raidguild\.org\/community/);
+    assert.match(llms, /\[Onchain Systems\]\(https:\/\/www\.raidguild\.org\/onchain\)/);
+    assert.doesNotMatch(llms, /railway\.app|canonical subdomain forthcoming/);
     assert.doesNotMatch(llms.toLowerCase(), /todo|placeholder|lorem ipsum/);
   });
 

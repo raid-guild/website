@@ -1,5 +1,20 @@
 # STATUS
 
+## Request #5214 · 2026-12-15 UTC — implementation ready for independent verification
+
+This request-specific entry supersedes historical checkout/baseline/push restrictions for this approved scope.
+
+- Worktree: `/data/workspaces/raidguild-website/cr-5214`; branch: `codex/cr-5214-raidguild-seo-aeo-follow-up-consolidate-`; source HEAD `92dd010957b6c590354746eb56ce9365ba3f1379` on current-main `57debe2`. Close HEAD is the following documentation-only commit containing this record. Initial worktree clean; no unrelated work.
+- Authority: canonical followup-scope-revisions-v2.md and conditional-merge-authorization.md authorize scoped implementation, commits/push and draft PR with normal automatic previews. Current-main baseline replaces historical macOS/October23 prerequisite. Workflow agents do not merge; root may orchestrate eventual conditional merge only after exact-head independent passing evidence.
+- Changed: `src/app/onchain/`, `src/lib/data/onchain.ts`; head graph route handling in `SharedEntitySchema.tsx`/layout and identity in `seo.ts`; error-specific `not-found.tsx`; narrative/shared discovery, Suns link, robots/sitemap/llms; same-tab local NarrativeAnchor;274320-byte WebP/metadata references; focused SEO/editorial/discovery tests. Full23-file source manifest and hashes in `seo-aeo-audit.json`.
+- Checks:157/157 tests, TypeScript noEmit, lint0 errors/one existing ThemeAnchor warning, production/preview20-page builds,20 no-JS cases1440/390 Day/Night plus hydrated navigation/FAQ, HTTP redirect/query/host checks, preview noindex/empty sitemap, image MIME/dimensions/size and public-output scan pass. Failure/repair history is in the audit. Review claims: home41/51, community48/90, shared0/6 remain.
+- Compared: home390 Day and community1440 Night to main baseline; onchain1440/390 source hero/art/type and candidate full page; OG full/social scale. Other matrix cases automated, screenshots captured. October23 parity **not verified**; source pixel parity not claimed.
+- Durable deliverables: fresh root SEO/AEO and safety audits; request artifacts for old-host324-asset inventory, staged301/provider/secondary routing plans, browser/HTTP/preview evidence and source-asset hashes. Original PNG remains for direct-link compatibility; actual share metadata uses WebP.
+- Close: source committed; this record/audits/provenance committed in the following docs commit. Scoped branch push and one draft PR to main are authorized delivery steps; exact final head and PR URL live in the request handoff. No merge, manual deploy, DNS/provider change, old-host redirect activation, secondary-property changes or form submission. Local3214/3215/3216 servers stopped. Worktree clean after docs commit.
+- Next: normal verify, independent code-review/repair, final review gate. Preserve conditional authorization without bypass; hand actual immutable PR/head to root. Reconcile PR110 not-found overlap if merge order changes.
+- Open follow-ups: provider-owned apex307; old-host cohort/fragment disposition and inbound-log/backlink coverage; live release verification; related AI sameAs not proven (omitted); page-specific lastmod omitted without reviewed significant-publication map; separate handbook-v2/handbook/origins/Portal/AI-site requests. Historical STATUS log beyond current sections was sampled, not completely re-read.
+
+
 ## Request #5057 · 2026-12-11 UTC — local implementation, push held
 
 This request-specific record supersedes the historical environment below for this task only.

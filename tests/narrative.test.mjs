@@ -408,7 +408,7 @@ describe("November 2 galleries and FAQs", () => {
   test("FAQ placeholders are never approved; the community FAQ reuses existing copy only", () => {
     const { clientsFaq } = clientsNarrative;
     const { communityFaq } = communityNarrative;
-    assert.equal(clientsFaq.items.length, 7);
+    assert.equal(clientsFaq.items.length, 9);
     for (const item of clientsFaq.items.slice(0, 6)) assert.equal(item.answer.reason, "claim", item.question.text);
     assert.equal(clientsFaq.items[6].answer.status, "approved");
     // Tae's editorial batch 02 (2026-11-10) answered cost without a figure: no placeholder, and no price stated.

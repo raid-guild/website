@@ -446,7 +446,7 @@ export const communityCapabilities: FeatureGalleryContent = defineNarrative("com
       title: capability("The onchain", "practice"),
       body: claim("A specialist practice rooted in the Guild’s onchain experience since 2019. Explore our work with protocols, products, governance, and shared ownership.", "existing-site", practiceNote),
       image: { src: "/images/illustrations/community/02-onchain-expedition-to-the-floating-hub.png", width: 1448, height: 1086, fit: "contain" },
-      link: { label: existing(onchainPractice.cta), href: onchainPractice.href, destination: claim("Railway production URL", "existing-site", "The practice link points to a railway.app deployment. Confirm the public URL.") },
+      link: { label: existing(onchainPractice.cta), href: onchainPractice.href },
     },
     {
       label: wording("Applied AI"),

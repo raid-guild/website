@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import Link from "next/link";
 import type { NarrativeLink } from "@/lib/narrative/types";
 import { useVenture } from "../shell/VentureShell";
 import { ReviewFlag } from "./Review";
@@ -14,6 +15,8 @@ export default function NarrativeAnchor({ link, className, children }: { link: N
   const section = link.section;
   const anchor = section ? (
     <a className={className} href={sectionHref(section)} onClick={(event) => section === "project-inquiry" ? followInquiryLink(event) : followSectionLink(event, section)}>{children}</a>
+  ) : link.href?.startsWith("/") && !link.href.startsWith("//") ? (
+    <Link className={className} href={link.href}>{children}</Link>
   ) : (
     <a className={className} href={link.href} target="_blank" rel="noopener noreferrer">{children}</a>
   );

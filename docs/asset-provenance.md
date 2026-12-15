@@ -309,3 +309,10 @@ brand repository under `typography/venture-beyond/`. Variable: weight 100–900,
 
 They replace the Last Duel OTF files (section of 2026-11-02), removed from the tracked tree the same day; they remain in
 Git history. Rewriting history to purge them would need separate owner approval.
+
+
+## Request #5214 — social optimization and onchain reuse (2026-12-15)
+
+Owner-authorized optimization of existing supplied hire-dao-2026.png (original2413092 bytes,1731×909, SHA256 ffbb00804772071a01961dd0254969264ce3639256f2942cb0428ea6e6d0b29e). Sharp WebP quality88/effort6 produces `public/images/venture/og/hire-dao-2026.webp`,274320 bytes, same dimensions, SHA256 d69b87fffe0300083a55d39e9f434ee63616c0b17baa7b3bd583f6c528242160. No generated/regenerated artwork. Full-size/social-scale typography and artwork reviewed; palette-PNG trial discarded for visible degradation. Homepage, AI and onchain social metadata use WebP; original PNG retained unchanged for existing direct links.
+
+Onchain source594744cf uses existing main assets: hero home-image-1-c.webp; home-divider.svg; services-image-1-bw.webp; portfolio-image-1-bw.webp; story-image-1-bw.webp; services-wizard-1.svg, icon-8bit-sorcerer.svg, services-archer-2.svg, services-scribe-3.svg, services-alchemist-4.svg; RaidGuild logo-RG-scroll-100.svg. Existing Mazius/EB Garamond fonts and approved project logo SVGs reused. No binary import or licence change. Selected source SHA256/identity receipts retained in request artifact onchain-asset-provenance.json. Existing source palette/type preserved through scoped layout adaptation, not a pixel-parity assertion.

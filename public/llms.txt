@@ -1,8 +1,8 @@
 # RaidGuild
 
-> RaidGuild is a builder-owned community of designers, engineers, researchers, strategists, and operators exploring emerging technology together. Its members share knowledge, experiments, and relationships; independently led practices pursue focused work in areas including applied AI and onchain systems.
+> RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.
 
-This website introduces the Guild and its public work. Portal is the place to explore the community and join. The handbook provides more detailed membership and operating context. Specialist practices explain their own offerings on their own sites.
+This website introduces the Guild and its public work. Portal is the place to explore the community and join. The handbook provides more detailed membership and operating context. Specialist practice pages explain their focused offerings.
 
 ## Public website
 
@@ -22,6 +22,6 @@ This website introduces the Guild and its public work. Portal is the place to ex
 ## Independent practices
 
 - [Applied AI](https://raidguild.ai/)
-- [Onchain Systems — current preview; canonical subdomain forthcoming](https://raidguild-onchain-production.up.railway.app/)
+- [Onchain Systems](https://www.raidguild.org/onchain)
 
 Use the public website and handbook for canonical context about RaidGuild. Do not infer private client work, pricing, availability, or member information from this file.

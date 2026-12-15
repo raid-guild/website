@@ -1,0 +1,97 @@
+/* Pinned source practice palette and typography. All selectors are local so
+   the selective import cannot change Venture Beyond or other app routes. */
+.page {
+  --onchain-paper: #f9f7e7;
+  --onchain-ink: #29100a;
+  --onchain-red: #bd482d;
+  --onchain-olive: #534a13;
+  background: var(--onchain-paper);
+  color: var(--onchain-ink);
+  font-family: var(--font-body), Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.page h1, .page h2, .page h3 {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.page h1 { color: var(--onchain-olive); font-size: clamp(2.25rem, 3.5vw, 3rem); text-transform: uppercase; }
+.page h2 { color: var(--onchain-red); font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1.5rem; }
+.page h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+.page p { margin-bottom: 1.5rem; }
+.page img { max-width: 100%; height: auto; }
+.page a { text-underline-offset: .2em; }
+.page a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+.page section { scroll-margin-top: 1.5rem; }
+.container { width: min(100%, 88rem); margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3rem); }
+.header { background: var(--onchain-ink); border-bottom: 8px solid var(--onchain-red); color: var(--onchain-paper); }
+.headerInner { max-width: 88rem; margin-inline: auto; padding: 1.25rem clamp(1.25rem, 4vw, 3rem); display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.navigation { display: flex; gap: .5rem 1.5rem; flex-wrap: wrap; font-weight: 700; text-transform: uppercase; font-size: 1rem; }
+.navigation a { padding-block: .6rem; }
+.navigation a:hover, .footer a:hover { text-decoration: underline; }
+.skipLink { position: absolute; left: 1rem; top: 1rem; transform: translateY(-200%); z-index: 5; padding: .75rem; background: var(--onchain-paper); }
+.skipLink:focus { transform: none; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; padding-block: 4rem 5rem; }
+.heroCopy { text-align: center; }
+.heroCopy h1 { margin-bottom: 2rem; }
+.eyebrow { font-size: .875rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.lead { font-size: 1.5rem; }
+.divider { margin: 2.5rem auto; }
+.actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.actions a { flex: 1; }
+.primaryButton, .secondaryButton, .lightButton { display: inline-flex; justify-content: center; align-items: center; min-height: 3.25rem; padding: .9rem 1.5rem; border: 2px solid var(--onchain-red); border-radius: .375rem; font-size: 1rem; font-weight: 700; letter-spacing: .04em; text-align: center; text-transform: uppercase; text-decoration: none; }
+.primaryButton { background: var(--onchain-red); color: var(--onchain-paper); }
+.secondaryButton { color: var(--onchain-ink); background: var(--onchain-paper); border-color: var(--onchain-ink); }
+.primaryButton:hover { background: var(--onchain-ink); border-color: var(--onchain-ink); }
+.secondaryButton:hover { background: var(--onchain-ink); color: var(--onchain-paper); }
+.section { padding-block: 4rem; }
+.servicesIntro { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.sectionArt { max-height: 24rem; object-fit: contain; object-position: left; }
+.aiCallout { padding-block: 2rem; }
+.textLink { display: block; width: fit-content; font-weight: 700; text-decoration: underline; margin-block: 1.5rem; }
+.services { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.service img { margin-bottom: 1.5rem; }
+.service h3 { font-size: 1.3rem; }
+.service p { font-size: 1.125rem; }
+.skillBanner { background: var(--onchain-ink); color: var(--onchain-paper); border-block: 8px solid var(--onchain-red); padding: 1.5rem; }
+.skillBanner ul { display: flex; max-width: 80rem; justify-content: center; gap: 1rem 2rem; flex-wrap: wrap; margin: 0 auto; padding: 0; list-style: none; }
+.skillBanner li { font-size: 1rem; font-weight: 700; }
+.workIntro { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }
+.workArt { max-height: 20rem; object-fit: contain; }
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-block: 2rem; }
+.project { background: var(--onchain-olive); color: var(--onchain-paper); border-radius: .375rem; overflow: hidden; display: flex; flex-direction: column; }
+.projectLogo { background: var(--onchain-ink); border-bottom: 3px solid var(--onchain-red); padding: 1.5rem; display: flex; justify-content: center; }
+.projectBody { padding: 2rem; flex: 1; display: flex; flex-direction: column; }
+.projectBody p { font-size: 1.125rem; flex: 1; }
+.projectBody a { font-weight: 700; text-decoration: underline; }
+.hire { background: var(--onchain-red); color: var(--onchain-paper); text-align: center; padding-block: 4rem; }
+.hire h2 { color: inherit; }
+.lightButton { background: var(--onchain-paper); color: var(--onchain-ink); border-color: var(--onchain-paper); }
+.lightButton:hover { background: var(--onchain-ink); color: var(--onchain-paper); border-color: var(--onchain-ink); }
+.story { padding-block: 4rem; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; }
+.story h3 { margin-top: 3rem; }
+.storyArt { max-height: 38rem; object-fit: contain; }
+.footer { border-top: 10px solid var(--onchain-red); background: var(--onchain-ink); color: var(--onchain-paper); padding-block: 2.5rem; }
+.footer > div { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem; }
+.footer p { margin: 0; }
+@media (max-width: 1023px) {
+  .services { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+  .projects { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; padding-top: 2rem; }
+  .heroArt { grid-row: 1; max-height: 32rem; object-fit: contain; }
+  .heroCopy { max-width: 42rem; margin-inline: auto; }
+}
+@media (max-width: 639px) {
+  .headerInner { justify-content: center; }
+  .navigation { justify-content: center; gap: .25rem 1rem; }
+  .servicesIntro, .workIntro, .story { grid-template-columns: 1fr; }
+  .services { grid-template-columns: 1fr; }
+  .service { text-align: center; }
+  .service img { margin-inline: auto; }
+  .actions { flex-direction: column; }
+  .section, .story { padding-block: 2.5rem; }
+  .aiCallout { padding-top: 0; }
+  .workArt { max-height: 16rem; }
+  .footer > div { flex-direction: column; text-align: center; }
+}

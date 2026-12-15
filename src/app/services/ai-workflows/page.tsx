@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 const path = "/services/ai-workflows";
 const title = "AI Workflows for Businesses | RaidGuild";
 const description = "Explore AI Bootstrap for hands-on team learning and Custom AI Engineering for scoped integrations and business workflows with human review.";
-const image = "/images/venture/og/hire-dao-2026.png";
+const image = "/images/venture/og/hire-dao-2026.webp";
 export const metadata: Metadata = {
   title: { absolute: title }, description, robots: ROBOTS,
   alternates: { canonical: canonicalUrl(path) },

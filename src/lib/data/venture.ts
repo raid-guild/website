@@ -19,7 +19,7 @@ export const activeSpears = [
     copy: "A specialist practice rooted in the Guild’s onchain experience since 2019. Explore its work with protocols, products, governance, and shared ownership.",
     tag: "ACTIVE SPEAR / ONCHAIN",
     status: "BATTLE-TESTED",
-    href: "https://raidguild-onchain-production.up.railway.app/",
+    href: "/onchain",
     cta: "Explore onchain work",
     art: "/images/neo/spear-onchain-v1.webp",
     artAlt: "Guild builders operating an onchain systems foundry",

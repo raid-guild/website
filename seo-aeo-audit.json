@@ -1,136 +1,204 @@
 {
-  "outcome": "implementation-validated-awaiting-push",
-  "request": 5057,
-  "date": "2026-12-11",
-  "revision": "f921cf6e68965bc978934c5ab2c60ee7b04d6449",
-  "branch": "radiant/ai-workflow-service",
-  "pr": "https://github.com/raid-guild/website/pull/113",
-  "baseline": "5509724977b16701cb3824097330dc438b74a808",
-  "preservedPrHead": "dcf341692314db7e0dadc813528024a081a94898",
+  "request": 5214,
+  "date": "2026-12-15",
+  "outcome": "implementation-validated-awaiting-independent-verification",
+  "revision": "92dd010957b6c590354746eb56ce9365ba3f1379",
+  "revisionNote": "Source commit; following documentation-only commit records these results. Durable implementation handoff pins final PR head.",
+  "branch": "codex/cr-5214-raidguild-seo-aeo-follow-up-consolidate-",
+  "baseline": "57debe2f1c3302dee26c3529188694d2701bc8c2",
+  "onchainSource": "594744cfad7f85a1eedc8f464db4340863b52e46",
+  "authority": [
+    "followup-scope-revisions-v2.md",
+    "conditional-merge-authorization.md"
+  ],
   "fileHashes": {
-    "next.config.ts": "8219c39563aa861d5b427a2b7ec5c5fdadd0a4e8bd8c5834bd735f8bf84615fb",
-    "package.json": "a6c9d19bcc99f41fb4a2219c445b3b544863062f759f9c1f81b5311cc5be2c8e",
-    "src/app/(venture)/community/page.tsx": "337b4f633f693f4525d3abe595570a30354e2bcd0d30577478991541bd264b72",
-    "src/app/(venture)/page.tsx": "12b7ea23932cae1d6248ae7c1dc73aedcd80a27015ec3216860ab5097f910c79",
-    "src/app/layout.tsx": "e9bead29c21dd8fc06f4d6b9d19cb861f09be47069885b49cfc2efe52b7cf9d0",
-    "src/app/services/ai-workflows/page.tsx": "72170d5705c2756e09f1a512c172a26e9c1b03e92fa653ed82d55979e43f6b5e",
-    "src/components/venture/gallery.module.css": "8330e1ce6b34bf8188ef80cfd5cd1e8d5b9c5a01ce56455e68d551456017c76f",
-    "src/components/venture/sections/Faq.tsx": "a71c6be73291141b88dfcafb8bbc2acf21ae3a66f0d4c9a636b7d75b07ec9cef",
-    "src/components/venture/sections/PreviousWorks.tsx": "7ed3e19de2bc0dfe34693769f24caf8e87581d6d9f3930bc70737be4e0018dde",
-    "src/components/venture/showcase.module.css": "84610cbb476df1684c308e0cfa0ee334e0bf6fd1016e701c2ac66b9070cb8c44",
-    "src/lib/narrative/clients.ts": "0d26cc2ccd2c4173c0df1321c944000cdb9c4750326876f1bb833a20c82ab3a6",
-    "src/lib/narrative/types.ts": "25cb75c4df823cca21842d270961acdd9dbf9555c54ce7b80cff5b4f2aa7bb39",
-    "src/lib/seo.ts": "4e0d16b3f67530317c1d7d0e5919bb991d25317ea93e7b3128b32c49c40bc453",
-    "tests/editorial.test.mjs": "4e6898c00bcc9c97bce796526e9f3cf5c7c3280adb15f617e665205e40bfd2ce",
-    "tests/narrative.test.mjs": "e57ac2b68eb29d5496d5800ddfff2cf37d4b4243ca6ce0cb8a902e6ea49d4654",
-    "tests/routes.test.mjs": "53a20f1cf2c559c3ae3a32ce2ba7ec2a0c37b1f92a5281e88c96632c7f483e7d",
-    "tests/seo.test.mjs": "89f0dbadbe468c85e6f67fff1e82a87aa17e991cba162e546038d36bfc279e76"
+    "public/images/venture/og/hire-dao-2026.webp": "d69b87fffe0300083a55d39e9f434ee63616c0b17baa7b3bd583f6c528242160",
+    "public/llms.txt": "adbc11a45fab9b0c89fb10767042ee82fb3220f8897aa5a9fc80c543fcc197c1",
+    "src/app/(venture)/page.tsx": "1ce0514fcee2552a5bed3620f2511d435620916a83cf1521d070bde303cbfd75",
+    "src/app/layout.tsx": "73a328ac9345d9b6c0524e2d1c6a4b1e13029edf37aa6633815354c44e9dc5c6",
+    "src/app/not-found.tsx": "90e4e52466894afe46c59863aa550fcc297fb99bf916a510efee7d4b0dcf207f",
+    "src/app/onchain/onchain.module.css": "e14a109bd904ef5b38d65c57e9571a209116d10409fd9777d8405c7be1db7593",
+    "src/app/onchain/page.tsx": "94e1335584d83f9f0983557f89348e86ac9c5b70d01465d5c66346c7ffcee4e1",
+    "src/app/services/ai-workflows/page.tsx": "890637f54f7597e24e063002a5248f28df07d145e3d8512bc520d3400aac9d86",
+    "src/app/sitemap.ts": "a061bfa238c1344787b32dc5ef70ed37d9583bd6aa28b1add6b33339b73ba73a",
+    "src/components/SharedEntitySchema.tsx": "6dcff3acc2d848735bf0c585192514666e61480633621bc6b64cdac6264c2f6f",
+    "src/components/venture/primitives/NarrativeAnchor.tsx": "572621d4a10a13390cbaa016894b4350751800e1dc90533400c93cdfe532ecb8",
+    "src/components/venture/sections/FeatureGallery.tsx": "a1b35ef8da19129beab4ae259d9474ef78ed2b04dee7ac84ce6ad742f54623d5",
+    "src/lib/agent-readiness.ts": "98c29bfcf6cae76afcdb4dcccb0335a6caab38834e1527fc9d47aa0a5bc1a085",
+    "src/lib/data/members.ts": "d3ae98503132a097e8789088ae0c25b9d5bd55bd99c5d7ad462f45739ec50358",
+    "src/lib/data/onchain.ts": "5f93e799d4236c489e4ffce0e1cbd1b04222cd863b8a1fd7bf95a92dc407063c",
+    "src/lib/data/venture.ts": "4f994e193125e737bdc6695684353a904a518c1ddf521757c197e1ea8e024aea",
+    "src/lib/narrative/clients.ts": "751381c251b871454aa8ade2709f16eb8a2c220c784ac59742aea8c9fa1ae80a",
+    "src/lib/narrative/community.ts": "9822131524ce66fd0a56c78e9a96a033e9d93a1be944b71561dd33236b26555b",
+    "src/lib/seo.ts": "abcc67a199bff834c9f02a47d0f7bb2e082f8e1411f83d19323704ce11e63f58",
+    "tests/agent-readiness.test.mjs": "9fef80774d68adbc268ad96a550fb1de8bc19d7b40bd47f475f94a24cf60aca9",
+    "tests/editorial.test.mjs": "8f88eba93018f84cdc60d9a84654562d10c773f8396691fef9fc94ec497605b5",
+    "tests/narrative.test.mjs": "2394473467acad1322a5c1a504f25b867fbfa5a910d43927eb93208a2e7860d5",
+    "tests/seo.test.mjs": "475f3f019a3e453772c717b7be5a1b9684ae2d8441c6a2567d3ff530927292dc"
   },
   "checks": [
     {
-      "check": "approved-definition",
+      "check": "repository",
       "outcome": "pass",
-      "evidence": "Exact approved paragraph is the first #top paragraph in initial HTML and visible with JavaScript disabled at 1440/390, light/dark. Editorial id clients.hero.dek preserved."
+      "evidence": "Bun frozen install; 157/157 tests; TypeScript noEmit; lint 0 errors/1 pre-existing ThemeAnchor warning; production and preview builds each 20/20 static pages; git diff --check."
     },
     {
-      "check": "visible-gaming-faq",
-      "outcome": "pass",
-      "evidence": "Exact approved question/answer is always visible without clicking or hydration. Existing six FAQ ids retained; new question appended as item 6. Other disclosure keyboard behavior unchanged."
+      "check": "onchain",
+      "outcome": "pass-local",
+      "evidence": "200, self canonical https://www.raidguild.org/onchain, ZERO rendered Organization nodes, one WebSite, five visible-service nodes. No mercenaries or Smart Contract Auditing copy. Static source artwork/typography/palette and linked fragment ids preserved through scoped adaptation; existing inquiry route reused."
     },
     {
-      "check": "shared-organization-in-head",
+      "check": "shared-identity",
       "outcome": "pass",
-      "evidence": "One Organization and WebSite in initial head of /, /community and /services/ai-workflows. Page graphs reference stable ids; six homepage Service providers preserved. Approved aliases, description, foundingDate, knowsAbout, sameAs and contactPoint verified."
+      "evidence": "Exact owner-attested description in homepage metadata, shared Organization and llms. One Organization remains on home/community/AI/error routes. SSR route-aware head component updates correctly during hydrated home/onchain/home navigation; static generation retained."
     },
     {
-      "check": "faq-consistency",
+      "check": "faq",
       "outcome": "pass",
-      "evidence": "All seven FAQPage entries equal the same published FAQ data. Browser confirms matching headings/answers, unit tests cover formatting and safe script escaping."
+      "evidence": "Exactly three changed/new FAQs: gaming replacement always visible; new agency and audits entries. Nine total homepage entries, generated from visible data; existing IDs and six older answers retained. Ownership/start-time addition absent."
     },
     {
-      "check": "project-evidence",
+      "check": "404",
       "outcome": "pass",
-      "evidence": "All nine existing approved descriptions and destination links match narrative data exactly in the visible initial-HTML project list. No new client, result or metric claims. Existing carousel retained; independent preliminary review checked rotation and keyboard focus pause."
+      "evidence": "Genuine 404, error-specific title/description, no canonical or marketing OG; Next noindex plus explicit noindex,follow agree. Root no longer inherits positive index on errors. PR110 overlap documented."
     },
     {
-      "check": "hire-compatibility",
-      "outcome": "pass",
-      "evidence": "Production recheck confirmed 404. Candidate returns 308 to /?utm_source=aeo#project-inquiry, preserving query and existing form behavior. Browser follows to visible anchor; no real inquiry submitted."
+      "check": "preservation",
+      "outcome": "pass-local",
+      "evidence": "All nine homepage project summaries remain SSR; existing AI route/link, inquiry and /hire308 with query survive. No dead Suns GitHub link; person retained using existing Portal-directory fallback."
     },
     {
-      "check": "metadata-indexing-discovery",
-      "outcome": "pass",
-      "evidence": "One H1, canonical URLs and noindex on local candidate routes; preview sitemap empty. Explicit fresh-process production indexing tests include only /, /community, /services/ai-workflows. Existing robots crawler policy preserved, chat remains excluded/noindex. AI service content, homepage link and sitemap entry from PR #113 preserved."
+      "check": "discovery",
+      "outcome": "pass-local",
+      "evidence": "Home/community link /onchain using same-tab internal Link, llms canonical link updated. Production sitemap contains four canonical 200 routes; no priority/changefreq or fabricated lastmod. Preview sitemap empty, all tested pages noindex. Robots Host removed, existing crawler/Sitemap policy retained."
     },
     {
-      "check": "official-links-and-history",
+      "check": "image",
       "outcome": "pass",
-      "evidence": "Fresh production HTTP: approved four sameAs and existing SVG logo all 200. Official handbook social links confirm account identity. Contemporary 2019 MetaCartel founder interview plus 2020 ecosystem update support formation/network wording; public launch in 2020 is distinct."
+      "evidence": "Actual home/AI/onchain share image is 274320-byte image/webp, 1731x909. Sharp quality88 effort6; typography/art checked at original and 600px social scale. Original 2413092-byte PNG retained for existing direct links. Palette PNG trial rejected for visible degradation."
     },
     {
-      "check": "responsive-and-baseline",
+      "check": "browser",
       "outcome": "pass",
-      "evidence": "11 browser scenarios: baseline/candidate / at 1440x1000 and 390x1000, light/dark, Hire audience, JavaScript disabled; hydrated /, /community and AI service at 390x844. No horizontal overflow, one H1, no hydrated page errors. Screenshots reviewed against clean main; longer hero copy moves heading upward as intended. Mobile project list stacks; FAQ answer readable."
+      "evidence": "20 JavaScript-disabled cases: five routes ×1440/390×Day/Night; status/H1/canonical/schema/overflow checks. Plus hydrated FAQ and home/onchain/home navigation, no page errors. Browser contexts closed in finally."
     },
     {
-      "check": "images-and-robots-recheck",
-      "outcome": "pass",
-      "evidence": "Both existing OG images return 200 with correct 1731x909 dimensions. Representative hero PNG 1819874 bytes optimizes to 229614-byte WebP at w1920 and 86674 at w750; service PNG 2291482 optimizes to 93716 bytes. No confirmed image/robots fault requiring source changes. No artwork or hosting cache policy changed."
+      "check": "redirects",
+      "outcome": "pass-existing-only",
+      "evidence": "Local /hire, /join, /agency and /clients preserve tested queries; app responds without redirect loops under apex/www/Railway/preview Host headers. Provider apex307 and old-host migration NOT changed."
     },
     {
-      "check": "technical",
-      "outcome": "pass",
-      "evidence": "Bun 1.4.5 frozen install, bun run test 156/156, explicit SEO+routes 18/18 after /hire addition, tsc --noEmit --incremental false exit 0, lint 0 errors/1 pre-existing HeaderJoin ThemeAnchor warning, production build 19/19, diff --check clean."
+      "check": "old-host-inventory",
+      "outcome": "complete-with-coverage-limits",
+      "evidence": "324 pinned public files HEAD200, source page/API route map, 189 browser resource URLs and31 outgoing URLs. No live writes. Unknown inbound backlinks/logs/unvisited chunks explicitly excluded. Exact-host staged per-route301 plan saved separately; no activation."
     },
     {
-      "check": "claims-review",
-      "outcome": "review-required",
-      "evidence": "bun run review:claims exit 0: homepage 43 claims/51 wording, community 49/90, shared 0/6. Existing unresolved narrative claims are unchanged; new identity/gaming copy uses operator-approved text."
+      "check": "public-safety",
+      "outcome": "pass-scoped",
+      "evidence": "Six public responses and38 compiled JS/CSS assets contain no supplied credential/context values or exposed review IDs. Reused selected public artwork has unchanged hashes. No invented client quotes, prices, dates, ownership/start promises or new security guarantees."
     }
   ],
-  "blockers": [
+  "coverage": [
     {
-      "severity": "high",
-      "check": "push-without-deployment",
-      "evidence": "PR #113 has Vercel deployment checks (last head deployment completed). No branch suppression is configured in the repo. Explicit no-preview-deploy instruction and AGENTS.md prohibition on unapproved deployment config changes require a resolution before push. Proposed vercel.json git.deploymentEnabled[\"radiant/ai-workflow-service\"]=false is prepared outside repo; authorization pending."
+      "item": 1,
+      "status": "provider-follow-up",
+      "detail": "Vercel apex permanent redirect needs exact separately authorized owning-edge change."
     },
     {
-      "severity": "high",
-      "check": "human-review",
-      "evidence": "Delivery-owner review of preserved AI offer wording and rendered layout remains required, plus final human review of combined scope. No merge/deploy authorized."
+      "item": 2,
+      "status": "implemented-local-release-gated",
+      "detail": "/onchain + discovery + sitemap atomic release; old host301 separately gated after live verification."
     },
     {
-      "severity": "high",
-      "check": "live-verification",
-      "evidence": "Candidate is local only. New URL/indexing/live JSON-LD/production sitemap must be verified after a separately authorized release."
+      "item": 3,
+      "status": "separate-handbook-v2-follow-up"
+    },
+    {
+      "item": 4,
+      "status": "implemented",
+      "detail": "Exact approved identity and error-specific404."
+    },
+    {
+      "item": 5,
+      "status": "not-added-condition-unproven",
+      "detail": "Related practice is not established same entity; official handbook supports omission."
+    },
+    {
+      "item": 6,
+      "status": "implemented",
+      "detail": "Agency FAQ."
+    },
+    {
+      "item": 7,
+      "status": "implemented",
+      "detail": "One senior team contract/frontend delivery sentence."
+    },
+    {
+      "item": 8,
+      "status": "implemented-three-only",
+      "detail": "Ownership/start-time FAQ held."
+    },
+    {
+      "item": 9,
+      "status": "implemented",
+      "detail": "Dead profile removed, member kept."
+    },
+    {
+      "item": 10,
+      "status": "implemented-with-dates-omitted",
+      "detail": "No reviewed per-route publication/revision map for this atomic candidate; shared commit/build times are not used as all-page dates."
+    },
+    {
+      "item": 11,
+      "status": "implemented"
+    },
+    {
+      "item": 12,
+      "status": "separate-handbook-follow-up"
+    },
+    {
+      "item": 13,
+      "status": "implemented-format-change",
+      "detail": "Actual OG now274320-byte WebP; legacy PNG retained."
+    },
+    {
+      "item": 14,
+      "status": "separate-origins-follow-up"
+    },
+    {
+      "item": 15,
+      "status": "separate-portal-follow-up"
+    },
+    {
+      "item": 16,
+      "status": "separate-ai-site-follow-up"
     }
+  ],
+  "comparison": {
+    "automated": "Five routes at1440/390 Day/Night. Onchain retains fixed source parchment palette in both global themes.",
+    "visualReviewed": [
+      "Home / Hire390 light versus main baseline, unchanged hero layout aside from variable video controls/loading",
+      "Community / Join1440 dark versus main baseline, unchanged hero layout aside from video loading",
+      "Onchain1440/390 light versus live old-host hero/source: original artwork/palette/type, intentionally static compact navigation and nonrotating imagery, isolated CSS, shorter approved copy and native links",
+      "Optimized OG full-size and600px social scale"
+    ],
+    "screenshotsCaptured": "Baseline and candidate home/community/AI at1440/390 Day/Night; onchain/error same matrix; source onchain1440/390.",
+    "october23Parity": "not verified; approved current-main baseline overrides it for this request",
+    "onchainPixelParity": "not claimed; selective adaptation and prohibited content removals"
+  },
+  "initialFailures": [
+    "Initial shell lacked curl/python/Bun. Bun obtained through Node fetch/extraction in /tmp; no dependency manifest or lockfile change.",
+    "First focused tests without Bun PATH failed subprocess checks. Full runs then exposed stale editorial counts (155/157 then156/157); corrected, final157/157.",
+    "First hydrated navigation test waited on current tab while original shared link opened new tab. Internal route rendering corrected, final21 browser cases pass.",
+    "First preview build was invoked before archive/install completed and lacked next; rerun after frozen install passed."
   ],
   "limitations": [
-    "Site verify and local-code-review workflow steps have not run for this revision; preliminary subagent review is not a substitute.",
-    "October 23 visual/editorial parity: not verified; current main explicitly authorized as comparison baseline. No pixel identity claim.",
-    "Static screenshot capture blocked video requests; loading controls and fixed overlays are capture limitations. JavaScript-disabled theme applied by browser evaluation.",
-    "Initial baseline build with out-of-root node_modules symlink failed; independent frozen install and rebuild passed. First browser networkidle wait timed out; DOM-ready/static capture rerun passed.",
-    "No exhaustive all-image audit, Lighthouse, public Rich Results Test or AI/ranking/result inclusion claims. Large existing poster PNGs and generic noindex chat sharing metadata remain review opportunities, not speculative fixes."
+    "Independent Site verification and code review remain pending; these implementation checks do not satisfy independent approval.",
+    "No live main-site release acceptance; current www /onchain was404 during inventory.",
+    "No production merge/deploy, provider/DNS/old-host redirects, secondary-property changes or real form submissions.",
+    "Safari/Firefox/physical devices/screen readers and full inbound backlink analytics not verified.",
+    "Existing review:claims backlog remains: home41 claims/51 wording, community48/90, shared0/6.",
+    "Historical STATUS log was sampled beyond current sections; full historical line-by-line reread not completed."
   ],
-  "sources": [
-    "https://handbook.raidguild.org/docs/overview/social-media",
-    "https://medium.com/metacartel/meet-odyssy-the-dao-launchers-d25fea4e169f",
-    "https://medium.com/metacartel/metacartel-ecosystem-update-2020-90713dbf8f01",
-    "https://medium.com/metacartel/metacartel-2020-recap-1980524ad8da",
-    "https://vercel.com/docs/project-configuration/git-configuration"
-  ],
-  "evidence": [
-    "implementation-browser-results.json",
-    "implementation-raw-results.json",
-    "production-evidence.json",
-    "production-followup.json",
-    "implementation-preliminary-review.json"
-  ],
-  "preview": {
-    "kind": "local-only",
-    "baseline": "http://127.0.0.1:3107",
-    "candidate": "http://127.0.0.1:3108",
-    "servers": "stopped at session close"
-  },
-  "publication": "blocked-pending-human-review-and-separate-release-authorization"
+  "next": "Normal workflow verify -> independent code review/repair loop -> final review gate. Hand off immutable PR/head to root for conditional merge orchestration; workflow agent must not merge."
 }

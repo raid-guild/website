@@ -4,7 +4,7 @@ export const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=no";
 export const ROBOTS_TEXT = [
   "User-agent: *", "Allow: /", `Content-Signal: ${CONTENT_SIGNAL}`, "",
   ...AI_CRAWLERS.flatMap((crawler) => [`User-agent: ${crawler}`, "Allow: /", `Content-Signal: ${CONTENT_SIGNAL}`, ""]),
-  "Sitemap: https://www.raidguild.org/sitemap.xml", "Host: https://www.raidguild.org", "",
+  "Sitemap: https://www.raidguild.org/sitemap.xml", "",
 ].join("\n");
 
 export const DISCOVERY_LINKS = ['</llms.txt>; rel="service-doc"', '</sitemap.xml>; rel="sitemap"'] as const;

@@ -11,8 +11,9 @@ import "./venture-beyond.css";
 // import { ThemeProvider } from "next-themes";
 import { Providers } from "@/providers/providers";
 import VercelAnalytics from "@/components/VercelAnalytics";
+import SharedEntitySchema from "@/components/SharedEntitySchema";
 import { themeBootScript } from "@/lib/theme";
-import { ASSET_ORIGIN, graph, jsonLd, organizationNode, websiteNode, ROBOTS, SITE_ORIGIN, X_HANDLE } from "@/lib/seo";
+import { ASSET_ORIGIN, graph, jsonLd, organizationNode, websiteNode, INDEXABLE, ROBOTS, SITE_ORIGIN, X_HANDLE } from "@/lib/seo";
 
 export const metadata: Metadata = {
   // Relative share images resolve on the serving host; canonical URLs are absolute (lib/seo.ts).
@@ -41,7 +42,9 @@ export const metadata: Metadata = {
       "Explore the people, ideas, and independent specialist practices growing from the RaidGuild community.",
   },
   // noindex on every host until go-live (lib/seo.ts).
-  robots: ROBOTS,
+  // Index/follow is the default. Do not inherit an explicit index directive on
+  // Next's automatic 404, which always emits noindex.
+  robots: INDEXABLE ? undefined : ROBOTS,
 };
 
 export default function RootLayout({
@@ -53,7 +56,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         {/* Shared entities live once in the initial head; page graphs refer to these stable ids. */}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(graph(organizationNode, websiteNode)) }} />
+        <SharedEntitySchema shared={jsonLd(graph(organizationNode, websiteNode))} practice={jsonLd(graph(websiteNode))} />
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         {/* Venture Beyond display faces (src/app/venture-beyond.css), preloaded as next/font did for Last Duel. */}
         <link rel="preload" href="/fonts/venture-beyond/VentureBeyond-Latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
