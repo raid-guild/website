@@ -6,6 +6,8 @@ Dates are commit dates (UTC-3), and every commit is reachable in this repository
 
 ## Unreleased
 
+- **SEO/AEO follow-up #5214 (2026-12-15, `92dd010`):** scoped /onchain consolidation, exact identity/three FAQ changes, error metadata, discovery/schema and optimized OG.157 tests, production/preview builds, TypeScript/lint and21 browser cases pass locally. Draft delivery; independent verification/review and live release remain pending. Provider redirects and secondary properties are separate gated follow-ups.
+
 - **Consolidated AEO foundation (2026-12-11, `f921cf6`, local only):** approved homepage definition and permanent gaming FAQ; shared head Organization graph; all nine existing project summaries in initial HTML; `/hire` compatibility redirect. Preserves PR #113 AI service page/link/sitemap. Build, TypeScript, lint, 156 tests, focused SEO/routes and browser checks pass; push held pending deployment suppression authorization. Independent workflow verification and human review remain pending.
 
 - **Venture Beyond replaces Last Duel (owner, 2026-11-24):** open-source display faces (SIL OFL 1.1) from the brand

@@ -1,5 +1,64 @@
 {
+  "request": 5214,
+  "date": "2026-12-15",
+  "revision": "92dd010957b6c590354746eb56ce9365ba3f1379",
+  "status": "pass-scoped-implementation-audit",
   "sanitizedText": "",
-  "changes": [],
-  "blockers": [{"type":"human_review","severity":"high","reason":"Offer copy needs delivery-owner review and rendered-layout approval before publication. This implementation is a draft PR only; no secrets, private client details, invented prices, metrics or security guarantees were added.","suggestedResolution":"Review service-page source and browser evidence, approve scope wording, then authorize release separately. No publication text is cleared by this gate."}]
+  "changes": [
+    "Owner-attested exact identity description and approved three-FAQ change; no speculative ownership/start terms.",
+    "Removed prohibited onchain terminology, dead profile link and stale temporary-host claims.",
+    "Reused approved current-main project summaries; did not import source testimonials or numeric financial outcomes."
+  ],
+  "blockers": [],
+  "checks": {
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "secretVariableNames": [],
+        "reviewIds": false
+      },
+      {
+        "route": "/community",
+        "status": 200,
+        "secretVariableNames": [],
+        "reviewIds": false
+      },
+      {
+        "route": "/services/ai-workflows",
+        "status": 200,
+        "secretVariableNames": [],
+        "reviewIds": false
+      },
+      {
+        "route": "/onchain",
+        "status": 200,
+        "secretVariableNames": [],
+        "reviewIds": false
+      },
+      {
+        "route": "/seo-aeo-missing-page-check",
+        "status": 404,
+        "secretVariableNames": [],
+        "reviewIds": false
+      },
+      {
+        "route": "/llms.txt",
+        "status": 200,
+        "secretVariableNames": [],
+        "reviewIds": false
+      }
+    ],
+    "assetScan": {
+      "files": 38,
+      "secretMatches": []
+    },
+    "publicTextChecks": [],
+    "failures": []
+  },
+  "limitations": [
+    "This is a scoped source/rendered-output scan, not an independent security audit or release approval.",
+    "Existing legacy copy review flags remain tracked; no unrelated claim rewrites.",
+    "Independent verify/code-review and exact-head release readiness are required before root conditional merge."
+  ]
 }
