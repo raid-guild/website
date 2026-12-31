@@ -92,7 +92,7 @@ export default function OnchainPage() {
               <h2>Looking for AI solutions?</h2>
               <p>We place AI engineers inside your team to build and run practical AI workflows.</p>
               <Link className={styles.primaryButton} href="/services/ai-workflows">Explore AI workflows</Link>
-              <a className={styles.textLink} href="https://raidguild.ai">Visit the AI practice ↗</a>
+              <a className={styles.textLink} href="https://ai.raidguild.org/">Visit the AI practice ↗</a>
             </div>
           </div>
           <div className={styles.services}>

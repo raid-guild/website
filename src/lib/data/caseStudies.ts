@@ -26,7 +26,7 @@ const project = (id: string, name: string, href: string): CaseStudyProject => ({
 });
 
 export const caseStudyProjects: CaseStudyProject[] = [
-  project("daohaus", "DAOhaus", "https://daohaus.org/"),
+  project("daohaus", "DAOhaus", "https://www.daohaus.club/"),
   project("daedalus", "Daedalus", "https://ddls.co"),
   project("brightid", "BrightID", "https://www.brightid.org/"),
   project("livepeer", "Livepeer", "https://livepeer.org"),

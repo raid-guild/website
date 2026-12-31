@@ -297,7 +297,7 @@ export const clientsCreed: CreedContent = defineNarrative("clients.creed", {
 export const clientsMeta: PageMetaContent = defineNarrative("clients.meta", {
   title: approved("RaidGuild | Smart Contracts, dApp & AI Development Studio", "owner-approval"),
   description: approved(
-    "RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.",
+    "RaidGuild is a fully remote builder collective working in web3 and applied AI, run as a DAO since 2019. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.",
     "owner-approval",
   ),
   shareTitle: approved("Hire RaidGuild: senior teams for hard onchain and AI builds", "owner-approval"),

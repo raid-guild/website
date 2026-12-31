@@ -1,5 +1,19 @@
 # STATUS
 
+## Merge verification · 2026-12-31
+
+- Owner explicitly requested merging the SEO PRs. Website source `5f21d3f` passes 157 existing tests + four cleanup tests, TypeScript, lint (one existing warning, zero errors), production build (20 pages), generated metadata/link and 404 noindex checks. Audit refreshed without source changes. Remote Vercel preview succeeded but requires login; local built HTML checked. No visual parity claim or live production claim. Next: merge exact reviewed source and verify production separately. Other repository PRs retain their own gates.
+
+## Scoped technical SEO cleanup · 2026-12-31
+
+- Follow-up: owner supplied exact fully-remote entity description; applied to homepage shared meta description (including OG/Twitter), Organization JSON-LD and llms.txt. DAOhaus card now targets verified HTTP200 `https://www.daohaus.club/`. Four focused source tests pass. Source hashes refreshed; release checks still pending. No quotes, ownership/start-time terms or dates published.
+
+- Owner explicitly approved current `website/main` baseline and feature-branch commits, push and PR in this session, superseding historical worktree/baseline restrictions for this scope. Clean isolated scratch checkout started at `8760f36`; branch `seo/remaining-aeo-cleanup`.
+- Direct AI links now use `ai.raidguild.org`; shared Organization sameAs adds the approved AI URL while retaining the same ID. Removed only Sasquatch's unreachable Boucherbox URL; card attribution and existing Portal fallback remain.
+- Focused source regressions: 3/3 pass; diff whitespace check passes. Full build, lint, TypeScript, rendered HTML and browser verification remain pending. Historical October 23 visual/editorial parity is not verified; no design, image, quote, ownership/start-time, crawler or date changes.
+- Current sections read; historical session log not re-audited. No merge, manual deployment or provider configuration change. Draft PR is the durable handoff; next: full CI/rendered verification and review before merge. Apex/provider redirects, legacy host migration, secondary repos and social image work remain separate unfinished scope.
+
+
 ## Request #5214 · 2026-12-15 UTC — implementation ready for independent verification
 
 This request-specific entry supersedes historical checkout/baseline/push restrictions for this approved scope.

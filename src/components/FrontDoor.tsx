@@ -144,7 +144,7 @@ export default function FrontDoor({ onEnter, isNight }: { onEnter: (destination:
         <p className={styles.homeNote}>Go far together. Explore the people, ideas, and shared ambition behind RaidGuild.</p>
         <nav className={styles.offerings} aria-label="Work with the network">
           <h2>Work with the network</h2>
-          <a href="https://raidguild.ai/" target="_blank" rel="noreferrer">
+          <a href="https://ai.raidguild.org/" target="_blank" rel="noreferrer">
             <span><strong>Applied AI</strong><small>Explore the AI practice · raidguild.ai</small></span><span aria-hidden="true">↗</span>
           </a>
           <a href="https://raidguild-onchain-production.up.railway.app/" target="_blank" rel="noreferrer">

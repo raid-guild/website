@@ -29,7 +29,7 @@ export default function AiWorkflowsPage() {
         <h2 id="bootstrap-title">AI Bootstrap</h2>
         <p>For business owners and teams who want practical help getting started. Work through everyday tasks, learn useful prompts and workflow patterns, and develop review habits your team can keep using.</p>
         <p>The program starts with a readiness conversation and a working session, followed by practice, check-ins and handoff guidance. Discuss the current program details with the team before booking.</p>
-        <p><a href="https://raidguild.ai/offerings">Explore the AI Bootstrap program</a></p>
+        <p><a href="https://ai.raidguild.org/offerings">Explore the AI Bootstrap program</a></p>
       </section>
       <section id="custom-ai-engineering" aria-labelledby="engineering-title">
         <h2 id="engineering-title">Custom AI Engineering</h2>

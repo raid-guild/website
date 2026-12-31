@@ -69,11 +69,11 @@ export default function ServicesSection() {
                   className="w-full lg:w-2/3"
                   data-click="services-raidguild-ai"
                   data-click-location="services_section"
-                  data-click-destination="https://www.raidguild.ai/"
+                  data-click-destination="https://ai.raidguild.org/"
                   rightIcon={<ExternalLink aria-hidden="true" />}
                 >
                   <a
-                    href="https://www.raidguild.ai/"
+                    href="https://ai.raidguild.org/"
                     target="_blank"
                     rel="noreferrer"
                   >
