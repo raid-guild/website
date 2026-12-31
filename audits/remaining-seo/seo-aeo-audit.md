@@ -1,5 +1,7 @@
-# Technical cleanup audit — draft, blocked for release
+# Technical cleanup audit — warning, local release checks passed
 
 Scope: direct AI links, Organization sameAs, exact owner-supplied fully-remote entity description, correct DAOhaus card destination and unreachable Boucherbox link removal. Exact changed source hashes are in the adjacent JSON. Shared Organization ID is unchanged. Sasquatch's name, BizDev role, image and existing Portal-directory fallback are retained. DAOhaus target returned HTTP 200; homepage description, Open Graph and Twitter share clientsMeta.description.text.
 
-Four source regression tests and whitespace check pass. Full build, lint, typecheck and rendered HTML/browser validation remain pending. No merge or deployment. Prior root audit reports are historical, not approval for this patch. Only the exact approved entity copy changed; no artwork, recency dates, crawler policy or client quotes changed.
+Source revision `5f21d3f7afcb3a717ae93b9b76959dc96e8adfb6`: four cleanup regressions and all 157 existing tests pass; TypeScript passes; lint has zero errors and one pre-existing HeaderJoin ThemeAnchor warning. Production build passes, generating 20 pages. Generated homepage, community, onchain and AI workflows HTML verified for preferred AI links and absence of old AI/Boucherbox URLs. Homepage meta/OG descriptions match exact approved copy; correct DAOhaus URL and shared Organization ID present. Generated 404 retains noindex. Vercel preview build succeeded, but preview requires login; local built HTML was checked instead.
+
+No layout/artwork changes; visual browser comparison not performed and no parity claim. Live production verification remains pending after merge. No blocking source findings remain. Prior root audits are historical. No recency dates, crawler policy or client quotes changed.

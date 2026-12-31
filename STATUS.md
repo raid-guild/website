@@ -1,5 +1,9 @@
 # STATUS
 
+## Merge verification · 2026-12-31
+
+- Owner explicitly requested merging the SEO PRs. Website source `5f21d3f` passes 157 existing tests + four cleanup tests, TypeScript, lint (one existing warning, zero errors), production build (20 pages), generated metadata/link and 404 noindex checks. Audit refreshed without source changes. Remote Vercel preview succeeded but requires login; local built HTML checked. No visual parity claim or live production claim. Next: merge exact reviewed source and verify production separately. Other repository PRs retain their own gates.
+
 ## Scoped technical SEO cleanup · 2026-12-31
 
 - Follow-up: owner supplied exact fully-remote entity description; applied to homepage shared meta description (including OG/Twitter), Organization JSON-LD and llms.txt. DAOhaus card now targets verified HTTP200 `https://www.daohaus.club/`. Four focused source tests pass. Source hashes refreshed; release checks still pending. No quotes, ownership/start-time terms or dates published.

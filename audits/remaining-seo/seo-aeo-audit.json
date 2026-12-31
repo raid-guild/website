@@ -1,5 +1,16 @@
 {
-  "outcome": "blocked",
+  "outcome": "warning",
+  "verifiedSourceRevision": "5f21d3f7afcb3a717ae93b9b76959dc96e8adfb6",
+  "releaseVerification": {
+    "productionBuild": "pass: RAIDGUILD_INDEXING=on SHOW_REVIEW_FLAGS=false bun run build, 20 static pages",
+    "fullTests": "pass: 157/157; focused cleanup tests 4/4",
+    "lint": "pass: zero errors, one pre-existing HeaderJoin ThemeAnchor warning",
+    "types": "pass: tsc --noEmit --incremental false",
+    "renderedHtml": "pass: generated homepage, community, onchain and AI workflows HTML use canonical AI URLs; no old AI or Boucherbox URL. Homepage meta and og descriptions match exact approved description, correct DAOhaus URL and shared Organization ID present. Generated 404 noindex preserved.",
+    "preview": "GitHub Vercel deployment succeeded; remote preview requires Vercel login. Local generated production HTML verified instead.",
+    "browserVisual": "not performed: no layout or artwork edits; no visual parity claim",
+    "liveProduction": "pending after merge; not claimed"
+  },
   "scope": "Canonical AI links, approved Organization.sameAs and exact entity description, correct DAOhaus destination, broken member link removal",
   "baseRevision": "8760f36",
   "sourceSha256": {
@@ -15,7 +26,7 @@
     "src/lib/seo.ts": "1ce73498fc8c411923141d11ff777cee541dfa52375e8efce071df3166b6aa8d"
   },
   "checks": [{"name":"focused source regressions","result":"pass","evidence":"node --test tests/seo-cleanup.test.mjs: 4/4"},{"name":"diff whitespace","result":"pass","evidence":"git diff --check"},{"name":"DAOhaus destination","result":"pass","evidence":"https://www.daohaus.club/ returned HTTP 200 on 2026-12-31"},{"name":"entity description source","result":"pass","evidence":"Exact owner-supplied description; homepage meta, Open Graph and Twitter share clientsMeta.description.text; Organization and llms carry same exact string."}],
-  "blockers": [{"severity":"high","reason":"Full build, typecheck, lint and rendered metadata/browser verification pending; do not mark ready or deploy."}],
+  "blockers": [],
   "warnings": ["Earlier root audits cover the previous release, not this patch.","No claim of increased AI-search visibility."],
   "notApplicable": ["No new article, FAQ, quote, date, image or layout changes."]
 }
