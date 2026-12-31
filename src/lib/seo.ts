@@ -61,7 +61,7 @@ export const organizationNode = {
   description: "RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.",
   foundingDate: "2019",
   knowsAbout: ["Smart contract development", "Web3 development", "DAO development", "dApp development", "Web3 product design", "Applied AI"],
-  sameAs: ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org"],
+  sameAs: ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org", "https://ai.raidguild.org/"],
   contactPoint: { "@type": "ContactPoint", contactType: "sales", url: `${SITE_ORIGIN}/#project-inquiry` },
 };
 

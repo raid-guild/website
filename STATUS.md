@@ -1,5 +1,13 @@
 # STATUS
 
+## Scoped technical SEO cleanup · 2026-12-31
+
+- Owner explicitly approved current `website/main` baseline and feature-branch commits, push and PR in this session, superseding historical worktree/baseline restrictions for this scope. Clean isolated scratch checkout started at `8760f36`; branch `seo/remaining-aeo-cleanup`.
+- Direct AI links now use `ai.raidguild.org`; shared Organization sameAs adds the approved AI URL while retaining the same ID. Removed only Sasquatch's unreachable Boucherbox URL; card attribution and existing Portal fallback remain.
+- Focused source regressions: 3/3 pass; diff whitespace check passes. Full build, lint, TypeScript, rendered HTML and browser verification remain pending. Historical October 23 visual/editorial parity is not verified; no design, image, quote, ownership/start-time, crawler or date changes.
+- Current sections read; historical session log not re-audited. No merge, manual deployment or provider configuration change. Draft PR is the durable handoff; next: full CI/rendered verification and review before merge. Apex/provider redirects, legacy host migration, secondary repos and social image work remain separate unfinished scope.
+
+
 ## Request #5214 · 2026-12-15 UTC — implementation ready for independent verification
 
 This request-specific entry supersedes historical checkout/baseline/push restrictions for this approved scope.

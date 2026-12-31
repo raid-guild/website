@@ -81,7 +81,6 @@ export const mercenaries: Mercenary[] = [
   {
     name: "Sasquatch",
     title: "BizDev",
-    link: "https://boucherbox.xyz/",
     imagePath: "/images/member-sasquatch.png",
     roleIcon: "/images/icon-og-learningnewthings.svg",
   },

@@ -50,7 +50,7 @@ describe("seo", () => {
     assert.equal(organizationNode["@id"], "https://www.raidguild.org/#organization");
     assert.deepEqual(organizationNode.alternateName, ["Raid Guild", "RaidGuild DAO"]);
     assert.equal(organizationNode.foundingDate, "2019");
-    assert.deepEqual(organizationNode.sameAs, ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org"]);
+    assert.deepEqual(organizationNode.sameAs, ["https://x.com/RaidGuild", "https://www.linkedin.com/company/raid-guild", "https://github.com/raid-guild", "https://handbook.raidguild.org", "https://ai.raidguild.org/"]);
     assert.deepEqual(organizationNode.knowsAbout, ["Smart contract development", "Web3 development", "DAO development", "dApp development", "Web3 product design", "Applied AI"]);
     assert.deepEqual(organizationNode.contactPoint, { "@type": "ContactPoint", contactType: "sales", url: "https://www.raidguild.org/#project-inquiry" });
     assert.equal(websiteNode.publisher["@id"], organizationNode["@id"]);

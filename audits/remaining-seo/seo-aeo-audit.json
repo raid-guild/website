@@ -1,0 +1,19 @@
+{
+  "outcome": "blocked",
+  "scope": "Canonical outbound AI links, approved Organization.sameAs, broken member link removal only",
+  "baseRevision": "8760f36",
+  "sourceSha256": {
+    "public/llms.txt": "af2ff84226f08c3f5b8c4f3ab0f444b79dc640ab5f1f7393be002dde847425ba",
+    "src/app/onchain/page.tsx": "c9feb30b4d13709ebc91b35d1d3dd8309eb22bcbb665a51a7d391734ff8da0a5",
+    "src/app/services/ai-workflows/page.tsx": "48fe173533e6c8f0bfed4ed92908f3903564ae23e6f9cfd4538222bfcd779298",
+    "src/components/FrontDoor.tsx": "a7c0709b67e2032bc52ef9d9aa7aca516892791a8787dbab289852a5c0a2df73",
+    "src/components/ServicesSection.tsx": "20b140a6b641157bba0fe45340f694a6a42eb817432ed99aba0fb0212c6fe2a5",
+    "src/lib/data/members.ts": "07f885f173c746a9d7481fb193a8dc7e24a42834a3f307b4b99a343268c24397",
+    "src/lib/data/venture.ts": "5726b86599d6456c4ecce7a44678a5680134cf343f88b8625c5a8fa5b3b0fcde",
+    "src/lib/seo.ts": "078555bfdc202f4effd8be6ed4896724658fe87347ced722bfb212e0abe1c76f"
+  },
+  "checks": [{"name":"focused source regressions","result":"pass","evidence":"node --test tests/seo-cleanup.test.mjs: 3/3"},{"name":"diff whitespace","result":"pass","evidence":"git diff --check"}],
+  "blockers": [{"severity":"high","reason":"Full build, typecheck, lint and rendered metadata/browser verification pending; do not mark ready or deploy."}],
+  "warnings": ["Earlier root audits cover the previous release, not this patch.","No claim of increased AI-search visibility."],
+  "notApplicable": ["No new article, FAQ, quote, date, image or layout changes."]
+}

@@ -8,7 +8,7 @@ export const activeSpears = [
     copy: "An independently led practice bringing the network’s technical curiosity to applied AI. Explore its work with agents, workflows, and the systems that support them.",
     tag: "ACTIVE SPEAR / RAIDGUILD.AI",
     status: "DEPLOYING",
-    href: "https://raidguild.ai",
+    href: "https://ai.raidguild.org/",
     cta: "Explore the AI practice",
     art: "/images/neo/spear-applied-ai-v1.webp",
     artAlt: "A field technologist working with an AI companion and portable systems",
