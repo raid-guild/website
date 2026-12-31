@@ -2,6 +2,8 @@
 
 ## Scoped technical SEO cleanup · 2026-12-31
 
+- Follow-up: owner supplied exact fully-remote entity description; applied to homepage shared meta description (including OG/Twitter), Organization JSON-LD and llms.txt. DAOhaus card now targets verified HTTP200 `https://www.daohaus.club/`. Four focused source tests pass. Source hashes refreshed; release checks still pending. No quotes, ownership/start-time terms or dates published.
+
 - Owner explicitly approved current `website/main` baseline and feature-branch commits, push and PR in this session, superseding historical worktree/baseline restrictions for this scope. Clean isolated scratch checkout started at `8760f36`; branch `seo/remaining-aeo-cleanup`.
 - Direct AI links now use `ai.raidguild.org`; shared Organization sameAs adds the approved AI URL while retaining the same ID. Removed only Sasquatch's unreachable Boucherbox URL; card attribution and existing Portal fallback remain.
 - Focused source regressions: 3/3 pass; diff whitespace check passes. Full build, lint, TypeScript, rendered HTML and browser verification remain pending. Historical October 23 visual/editorial parity is not verified; no design, image, quote, ownership/start-time, crawler or date changes.

@@ -1,6 +1,6 @@
 # RaidGuild
 
-> RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.
+> RaidGuild is a fully remote builder collective working in web3 and applied AI, run as a DAO since 2019. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.
 
 This website introduces the Guild and its public work. Portal is the place to explore the community and join. The handbook provides more detailed membership and operating context. Specialist practice pages explain their focused offerings.
 

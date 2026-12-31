@@ -63,7 +63,7 @@ describe("seo", () => {
 
   test("approved identity and gaming answer survive public filtering with stable editorial ids", () => {
     const definition = "RaidGuild is a builder-owned collective of web3 and AI developers, designers, and strategists that builds products for protocols, DAOs, and startups.";
-    assert.equal(organizationNode.description, "RaidGuild is a builder-owned web3 and applied-AI development collective (a DAO since 2019), not a gaming guild. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.");
+    assert.equal(organizationNode.description, "RaidGuild is a fully remote builder collective working in web3 and applied AI, run as a DAO since 2019. Small senior teams build smart contracts, dApps, DAOs, and AI products for protocols, DAOs, and startups.");
     assert.equal(forAudience(clientsHero, false).dek.text, `${definition} It formed in 2019 out of the MetaCartel network and is run as a DAO.`);
     assert.equal(clientsHero.dek.id, "clients.hero.dek");
     const items = forAudience(clientsFaq, false).items;

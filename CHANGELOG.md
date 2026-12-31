@@ -6,6 +6,8 @@ Dates are commit dates (UTC-3), and every commit is reachable in this repository
 
 ## Unreleased
 
+- **SEO entity follow-up (2026-12-31, draft):** exact approved fully-remote entity description and correct DAOhaus case-study destination; four focused source regressions pass, full release checks pending.
+
 - **Technical SEO cleanup (2026-12-31, draft):** canonical AI outbound links, approved shared Organization sameAs, and removal of unreachable Boucherbox link while preserving member attribution. Three focused source tests pass; full release verification remains pending.
 
 - **SEO/AEO follow-up #5214 (2026-12-15, `92dd010`):** scoped /onchain consolidation, exact identity/three FAQ changes, error metadata, discovery/schema and optimized OG.157 tests, production/preview builds, TypeScript/lint and21 browser cases pass locally. Draft delivery; independent verification/review and live release remain pending. Provider redirects and secondary properties are separate gated follow-ups.

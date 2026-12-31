@@ -21,7 +21,7 @@ describe("public narrative content", () => {
     const works = publicTree.clientsNarrative.clientsPreviousWorks.works;
     assert.deepEqual(works.map((w) => w.id), ["daohaus", "daedalus", "brightid", "livepeer", "hypercerts", "pocket", "problem", "gitcoin", "yieldnest"]);
     assert.equal(works[0].description.id, "clients.previousWorks.works.0.description");
-    assert.equal(works[0].link.href, "https://daohaus.org/");
+    assert.equal(works[0].link.href, "https://www.daohaus.club/");
     assert.equal(publicTree.communityNarrative.communityQueenRaida.artwork.src, "/images/venture/entities/queen-raida/queen-rectangle.png");
   });
 
